@@ -1,0 +1,39 @@
+1. Build each tool and run its own simulation tests
+   input180   built. 20 valid dry routes at 180 pt/s, 80 malformed routes rejected. No input posted. / Witness checks: 30
+   mask393    built. 4 simulated, 12 changes and 18 out-of-scope/old routes rejected
+   hidden180  built. 4 simulated, 16 changes and 14 out-of-scope routes rejected
+   undo       built. Release tests passed: 18 / Wrong binary rejected before any GUI call
+2. Simulate every published route (no input posted)
+   tool       route     moves clicks  path pt pace pt/s simulated s
+   input180   Q1a-FT        1      0     60.0     180.0       0.913
+   input180   Q1a-LR        2      1    457.0     180.0       2.694
+   input180   Q1b-FT        1      0     60.0     180.0       0.913
+   input180   Q1b-LR        3      2    872.3     180.0       5.306
+   input180   Q2a-FT        2      0    204.0     180.0       1.713
+   input180   Q2a-LR        2      1    478.9     180.0       2.816
+   input180   Q2b-FT        2      0    204.0     180.0       1.713
+   input180   Q2b-LR        3      2    822.8     180.0       5.031
+   input180   Q3a-FT        2      0     34.0     180.0       0.769
+   input180   Q3a-LR        2      1    448.1     180.0       2.645
+   input180   Q3b-FT        2      0     34.0     180.0       0.769
+   input180   Q3b-LR        3      2    835.1     180.0       5.099
+   input180   Q5a-FT        1      0     60.0     180.0       0.913
+   input180   Q5a-LR        2      1    632.8     180.0       3.671
+   input180   Q5b-FT        1      0     60.0     180.0       0.913
+   input180   Q5b-LR        2      1    632.8     180.0       3.971
+   input180   Q6a-FT        1      0     39.0     180.0       0.797
+   input180   Q6a-LR        2      1    598.5     180.0       3.480
+   input180   Q6b-FT        1      0     39.0     180.0       0.797
+   input180   Q6b-LR        2      1    598.5     180.0       3.780
+   mask393    Q5a-FT        1      0     60.0     180.0       0.913
+   mask393    Q5a-LR        2      1    634.0     180.0       3.677
+   mask393    Q5b-FT        1      0     60.0     180.0       0.913
+   mask393    Q5b-LR        2      1    634.0     180.0       3.977
+   hidden180  Q5b-FT        1      0     60.0     180.0       0.913
+   hidden180  Q5b-LR        3      1    981.2     180.0       5.906
+   hidden180  Q6b-FT        1      0     39.0     180.0       0.797
+   hidden180  Q6b-LR        3      1   1102.4     180.0       6.579
+
+PASS: 28 routes simulated, every log marked synthetic=true. No input was posted.
+Simulated seconds are a planned timeline, not a result. Coordinates belong to the original
+1280 x 800 point workspace; check them against your own layout before any live run.

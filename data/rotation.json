@@ -1,0 +1,184 @@
+[
+  {
+    "pair": 1,
+    "route": "Quick Edit",
+    "cropState": "bc5d5594afdbb7b7a6a61b3be7b34ba98b4c1dff8a3789c06ec40ab3621a7e4d",
+    "photo": "Bulk-001",
+    "start": 0.0,
+    "angle": -5.12,
+    "seconds": 0.767,
+    "events": [
+      [
+        "keyDown",
+        113
+      ],
+      [
+        "move",
+        599
+      ],
+      [
+        "keyUp",
+        880
+      ]
+    ],
+    "startSHA256": "18851606c168d55c599dc4d5208d63a9899ed00eee3ec3aaa57643c7c55c749f",
+    "endSHA256": "50dc4c513917b6580b16bfef37d3f44051246d4dcf616fa774ef8cf84327f4bc",
+    "inputSHA256": "0c9293d7ca02692c414c9d9528f987c7c2fca928b921c0751c7853d7f415f45d"
+  },
+  {
+    "pair": 1,
+    "route": "Crop corner",
+    "cropState": "bc5d5594afdbb7b7a6a61b3be7b34ba98b4c1dff8a3789c06ec40ab3621a7e4d",
+    "photo": "Bulk-001",
+    "start": 0.0,
+    "angle": -5.04,
+    "seconds": 2.048,
+    "events": [
+      [
+        "keyDown",
+        127
+      ],
+      [
+        "keyUp",
+        188
+      ],
+      [
+        "move",
+        544
+      ],
+      [
+        "click",
+        1933
+      ],
+      [
+        "drag",
+        1994
+      ],
+      [
+        "keyDown",
+        2115
+      ],
+      [
+        "keyUp",
+        2175
+      ]
+    ],
+    "startSHA256": "18851606c168d55c599dc4d5208d63a9899ed00eee3ec3aaa57643c7c55c749f",
+    "endSHA256": "ef7329c4ffcaaf7ade517668399b1295f909373465792485e20a972d39f26a24",
+    "inputSHA256": "8f02dd4c6fdffd2cc11394ca364e8134d318a5d0a0839311feff2448ac81cc9d"
+  },
+  {
+    "pair": 1,
+    "route": "Angle slider",
+    "cropState": "bc5d5594afdbb7b7a6a61b3be7b34ba98b4c1dff8a3789c06ec40ab3621a7e4d",
+    "photo": "Bulk-001",
+    "start": 0.0,
+    "angle": -5.16,
+    "seconds": 3.094,
+    "events": [
+      [
+        "keyDown",
+        141
+      ],
+      [
+        "keyUp",
+        202
+      ],
+      [
+        "move",
+        571
+      ],
+      [
+        "click",
+        2993
+      ],
+      [
+        "drag",
+        3053
+      ],
+      [
+        "keyDown",
+        3175
+      ],
+      [
+        "keyUp",
+        3235
+      ]
+    ],
+    "startSHA256": "18851606c168d55c599dc4d5208d63a9899ed00eee3ec3aaa57643c7c55c749f",
+    "endSHA256": "7b4ce8bbc9765246232b280f45dce405f18bfd39fc73c21c646fdb4214df752c",
+    "inputSHA256": "23977c4e3cdc6f698b4a9879f7b46436e05c5026e54c9f72856a786653e0c682"
+  },
+  {
+    "pair": 2,
+    "route": "Quick Edit",
+    "cropState": "bc5d5594afdbb7b7a6a61b3be7b34ba98b4c1dff8a3789c06ec40ab3621a7e4d",
+    "photo": "Bulk-001",
+    "start": 0.0,
+    "angle": -4.8,
+    "seconds": 0.748,
+    "events": [
+      [
+        "keyDown",
+        122
+      ],
+      [
+        "ready",
+        544
+      ],
+      [
+        "move",
+        544
+      ],
+      [
+        "keyUp",
+        870
+      ]
+    ],
+    "startSHA256": "9dc2a488ce6715eb8dd85060f0200266d4048dae992164d0e2dc1d1cc9fad50d",
+    "endSHA256": "b2c7c7faf2a4c3888d3e91cf9e5bce4fa81edc63dc3e732304e85a16a6fd108a",
+    "inputSHA256": "5f9f6ed898631af72717b1fe07b2ce9cbcd53ebe31118cdbd111b64743624b50"
+  },
+  {
+    "pair": 2,
+    "route": "Crop corner",
+    "cropState": "bc5d5594afdbb7b7a6a61b3be7b34ba98b4c1dff8a3789c06ec40ab3621a7e4d",
+    "photo": "Bulk-001",
+    "start": 0.0,
+    "angle": -4.92,
+    "seconds": 2.049,
+    "events": [
+      [
+        "keyDown",
+        105
+      ],
+      [
+        "keyUp",
+        165
+      ],
+      [
+        "move",
+        524
+      ],
+      [
+        "click",
+        1914
+      ],
+      [
+        "drag",
+        1974
+      ],
+      [
+        "keyDown",
+        2095
+      ],
+      [
+        "keyUp",
+        2154
+      ]
+    ],
+    "startSHA256": "4d0dc227b4a79b80fc526eb0728ce1127608ca778ed15451ce59ecb8d7685025",
+    "endSHA256": "a87dfeeff8373a1dfd24fbb1ab2642054723dc5778e2829bbb946ee41818b7a4",
+    "inputSHA256": "db7e7fab8844ac685900c7c9392aa3fc646d8744ae25c548191fc026bee6090b"
+  }
+]

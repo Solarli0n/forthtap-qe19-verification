@@ -1,0 +1,8 @@
+{
+  "spec": "basic-180-461-v-468-r1",
+  "commit": "9a48d6b13726928b6fa93bdffca3ae0011db68d9",
+  "build": "0.9.468",
+  "candidateExeSHA": "01e5c8531a2bd8d3c57129f42e49dabfd14f14600e396d64778cbcd657b031bb",
+  "candidateModuleTreeSHA256": "35236284e0632fcae1f057d675c3dab4eba40d410c69646c15f24e56a741f365",
+  "stockModuleTreeSHA256": "0ed72fed7193b65e962095d50ebda96b62fb4d7ad00e91697f1bc3a24f5243f9"
+}

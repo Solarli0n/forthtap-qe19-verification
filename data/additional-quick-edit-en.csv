@@ -1,0 +1,47 @@
+ID,Task,Start,Build,Series,Pair,FT s,LR s,Status
+Q2a,Temperature +20,Slider visible,0.9.468,formal,1,1.854151333332993,2.9037644583149813,Included
+Q2a,Temperature +20,Slider visible,0.9.468,formal,2,,2.904049541684799,Excluded
+Q2a,Temperature +20,Slider visible,0.9.468,formal,3,1.8635864999960177,2.9026052083354443,Included
+Q2a,Temperature +20,Slider visible,0.9.468,formal,4,1.8491620833519846,2.907100458338391,Included
+Q2a,Temperature +20,Slider visible,0.9.468,formal,5,,2.9056519999867305,Excluded
+Q2a,Temperature +20,Slider visible,0.9.468,formal,6,1.824696333380416,2.891150583338458,Included
+Q2a,Temperature +20,Slider visible,0.9.468,formal,7,1.9140651249908842,2.9055937083321624,Included
+Q2a,Temperature +20,Slider visible,0.9.468,formal,8,,2.905656541697681,Excluded
+Q2a,Temperature +20,Slider visible,0.9.468,formal,9,,2.902051000040956,Excluded
+Q2a,Temperature +20,Slider visible,0.9.468,formal,10,,2.896708416636102,Excluded
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,1,,5.1887379583204165,Excluded
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,2,,5.189769416640047,Excluded
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,3,1.8258244999451563,5.187477958330419,Included
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,4,1.845890041673556,5.186864416638855,Included
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,5,1.8426054582814686,5.1781547499704175,Included
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,6,1.8611071250052191,5.184236458328087,Included
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,7,,5.175113083329052,Excluded
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,8,,5.184523458359763,Excluded
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,9,,5.17043774999911,Excluded
+Q2b,Temperature +20,Slider hidden,0.9.468,formal,10,,5.165638041682541,Excluded
+Q3a,Tint +3,Slider visible,0.9.468,formal,1,,2.720915874990169,Excluded
+Q3a,Tint +3,Slider visible,0.9.468,formal,2,,2.730447958339937,Excluded
+Q3a,Tint +3,Slider visible,0.9.468,formal,3,0.9127785416785628,2.73386625002604,Included
+Q3a,Tint +3,Slider visible,0.9.468,formal,4,0.9156054166378453,2.7315714999567717,Included
+Q3a,Tint +3,Slider visible,0.9.468,formal,5,0.9036248750053346,2.7346947916666977,Included
+Q3a,Tint +3,Slider visible,0.9.468,formal,6,0.8766267916653305,2.717961666698102,Included
+Q3a,Tint +3,Slider visible,0.9.468,formal,7,,2.724092499993276,Excluded
+Q3a,Tint +3,Slider visible,0.9.468,formal,8,,2.7313890833756886,Excluded
+Q3a,Tint +3,Slider visible,0.9.468,formal,9,,2.7331743332906626,Excluded
+Q3a,Tint +3,Slider visible,0.9.468,formal,10,,2.729853999975603,Excluded
+Q5a,Mask exposure +0.30 EV,Slider visible,0.9.468,calibration,1,0.9833075000206009,3.759424416697584,Included
+Q5a,Mask exposure +0.30 EV,Slider visible,0.9.468,calibration,2,,3.7577420833404176,Excluded
+Q5a,Mask exposure +0.30 EV,Slider visible,0.9.468,calibration,3,0.9881447499501519,3.7566395416506566,Included
+Q5b,Mask exposure +0.30 EV,Slider hidden,0.9.462,pilot,1,0.8959937083418481,3.0078890416480135,Excluded
+Q5b,Mask exposure +0.30 EV,Slider hidden,0.9.462,pilot,2,0.8788261249719653,3.015705291676568,Included
+Q5b,Mask exposure +0.30 EV,Slider hidden,0.9.462,pilot,3,0.8962787083291914,3.0161004583060276,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,1,0.8123493333114311,2.86061125001288,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,2,0.7895080833404791,2.8555792500264943,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,3,0.7965283333323896,2.853297958354233,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,4,0.7870228333340492,2.8476511666667648,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,5,0.8092743333254475,2.8560897083370946,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,6,0.7968038333347067,2.888294041651534,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,7,0.7981332083290908,2.8528093750064727,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,8,0.8006504999939352,2.8547587916837074,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,9,0.7994945833343081,2.846749208343681,Included
+Q6b,Brush size 20 to 35,Slider hidden,0.9.462,formal,10,0.8078828750003595,2.8481429166859016,Included

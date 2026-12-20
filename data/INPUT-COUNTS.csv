@@ -1,0 +1,5 @@
+Condition,LR discrete clicks,LR drags,LR key holds,FT discrete clicks,FT drags,FT key holds,Definition
+Q1a,0,1,0,0,0,1,Timed user input only; a drag is not also counted as a click
+Q1b,1,1,0,0,0,1,Timed user input only; a drag is not also counted as a click
+Q3b,1,1,0,0,0,1,Timed user input only; a drag is not also counted as a click
+Q6a,0,1,0,0,0,1,Timed user input only; a drag is not also counted as a click
