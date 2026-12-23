@@ -225,6 +225,41 @@ def additional(attempts, older):
     return out
 
 
+def followup():
+    """The 22 December follow-up on build 0.9.468 (data/followup-2026-12-22-*.csv).
+
+    The same rules as the primary test: 2 of 3 calibrations per side, 10 formal
+    slots, at least 8 pairs in which both sides reached the target. The run logs
+    the pace check itself; this file keeps each slot's outcome and input time.
+    Rows are named as on the site: Q1a-360 is Q1a at 360 pt/s, Q6b-S is the
+    hidden Size slider reached by a short scroll at 180 pt/s.
+    """
+    with (DATA / 'followup-2026-12-22-pairs.csv').open(encoding='utf-8') as f:
+        rows = list(csv.DictReader(f))
+    with (DATA / 'followup-2026-12-22-summary.csv').open(encoding='utf-8') as f:
+        summary = {(r['experiment'], r['pt_s']): r for r in csv.DictReader(f)}
+    out = {}
+    for site_id, case, speed in (('Q1a-360', 'Q1a', '360'), ('Q6b-S', 'Q6b-S', '180')):
+        mine = [r for r in rows if r['experiment'] == case and r['pt_s'] == speed]
+        cal = [sum(r[side + '_status'] == 'hit' for r in mine if r['phase'] == 'cal') for side in ('FT', 'LR')]
+        formal = [r for r in mine if r['phase'] == 'formal']
+        good = [r for r in formal if r['FT_status'] == r['LR_status'] == 'hit']
+        if [r['paired'] == '1' for r in formal] != [r in good for r in formal]:
+            fail(f'{site_id}: the "paired" column disagrees with the two outcomes')
+        if len(formal) != 10 or min(cal) < 2 or len(good) < 8:
+            fail(f'{site_id}: does not meet the rules (calibrations {cal}, {len(good)} of {len(formal)} pairs)')
+            continue
+        out[site_id] = stats([(float(r['FT_s']), float(r['LR_s'])) for r in good])
+        out[site_id]['planned'] = 10
+        s = summary[case, speed]
+        if (s['status'], int(s['accepted_pairs'])) != ('accepted', len(good)) or \
+                abs(float(s['savings_pct']) - out[site_id]['pct']) > 1e-9:
+            fail(f'{site_id}: followup-2026-12-22-summary.csv disagrees with the pairs')
+    found = ', '.join('%s %d pairs' % (k, v['n']) for k, v in out.items())
+    print(f'  Follow-up of 22 December: {found}.')
+    return out
+
+
 def rotation():
     """Q4a: two pairs, Quick Edit against the crop corner, target -5 deg +-0.2 deg from 0 deg on Bulk-001."""
     routes = json.loads((DATA / 'rotation.json').read_text(encoding='utf-8'))
@@ -340,7 +375,7 @@ def text_claims(attempts, ids, readback, pages):
          shown(median(arrive(r)[0]['elapsed'] for r in lr), 2) == 2.51),
         ('index.html', 'A1: Lightroom verified sooner', 'Lightroom reached the verified result 0.551 s sooner',
          shown(readback['A1']['FT'] - readback['A1']['LR'], 3) == 0.551),
-        ('index.html', 'P1: Lightroom finished sooner through verification', 'Lightroom finished 0.294 s sooner',
+        ('index.html', 'P1: Lightroom verified sooner', 'Lightroom reached the verified result 0.294 s sooner',
          shown(readback['P1']['FT'] - readback['P1']['LR'], 3) == 0.294),
     ]
     good = 0
@@ -379,7 +414,7 @@ def main():
           f'({", ".join(main_results)}), {sum(len(ids[k]) for k in main_results)} pairs.')
     extra = additional(attempts, jsonl('quick-462.jsonl'))
     tools, readback = copy_and_sync(jsonl('tool-events.jsonl'))
-    everything = {**extra, **tools, 'Q4a': rotation(), **main_results}
+    everything = {**extra, **tools, 'Q4a': rotation(), **main_results, **followup()}
 
     pages = [(SITE / 'method.html', True), (SITE / 'index.html', False)]
     pages += [(p, 'method' in p.name or 'benchmark-methodology' in p.name) for p in args.html]

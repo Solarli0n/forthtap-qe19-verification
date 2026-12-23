@@ -35,12 +35,12 @@ It reads files and writes nothing. It:
 The last line says `PASS` or `FAIL`. Expected result for this pack:
 
 ```
-PASS: 108 table rows on 4 pages and 5 text figures agree with the raw logs. 0 problems.
+PASS: 58 table rows on 2 pages and 5 text figures agree with the raw logs. 0 problems.
 ```
 
-To check the live site instead of the saved pages, save the page from your browser and pass it in: `python3 checks/check_numbers.py --html benchmark-methodology.html`. To confirm this pack matches the data zip on the site: `--zip forthtap-data-2026-12-20.zip`.
+To check the live site instead of the saved pages, save https://forthtap.com/benchmark/method from your browser as `method.html` and pass it in: `python3 checks/check_numbers.py --html method.html`. The results page https://forthtap.com/benchmark/ works the same way. To confirm this pack matches the data zip on the site: `--zip forthtap-data-2026-12-20.zip`.
 
-What the logs are: `data/ATTEMPTS.jsonl` holds all 183 attempts of the primary test (51 calibration, 132 formal), each with its input events, pace, start and end values read twice, and the reset check. `synthetic: false` marks input that was really delivered to the screen. `data/quick-462.jsonl`, `data/rotation.json` and `data/tool-events.jsonl` hold the additional series. Personal paths and screenshots were removed before publication. Each record keeps the SHA-256 of its private source log.
+What the logs are: `data/ATTEMPTS.jsonl` holds all 183 attempts of the primary test (51 calibration, 132 formal), each with its input events, pace, start and end values read twice, and the reset check. `synthetic: false` marks input that was really delivered to the screen. `data/quick-462.jsonl`, `data/rotation.json` and `data/tool-events.jsonl` hold the additional series. `data/followup-2026-12-22-pairs.csv` holds every slot of the 22 December follow-up (Q1a-360 and Q6b-S). Personal paths and screenshots were removed before publication. Each record keeps the SHA-256 of its private source log.
 
 ## 2. Repeat the test
 
@@ -84,7 +84,7 @@ What is not included, and what a new run must supply itself:
 
 ## 3. Versions
 
-`VERSIONS.md` lists the exact builds: ForthTap 0.9.468 test build with plug-in 0.9.468.1 and commit `9a48d6b`, Lightroom Classic 16.0, macOS 27.0.1, the Mac model and the 1280 × 800 point workspace.
+`VERSIONS.md` lists the exact builds: ForthTap 0.9.468 test build with plug-in 0.9.468.1 and commit `9a48d6b`, Lightroom Classic 16.0, macOS 27.0.1, the Mac model and the 1280 × 800 point workspace. It also gives the public release ForthTap 0.9.472 of 23 December 2026, with its download link and hashes. We have not repeated the timings on that release.
 
 ## Limits
 

@@ -1,6 +1,6 @@
 # ForthTap and Lightroom Classic input timing
 
-ForthTap's own scripted input study, 18–20 December 2026. The primary Quick Edit series in Lightroom Classic 16.0 and local ForthTap 0.9.468 with module 0.9.468.1 ran on a single Mac. This archive supports checking the recorded measurements and the arithmetic. It excludes the app binaries, live input tool, original catalog, screenshots and private environment checks.
+ForthTap's own scripted input study, 18–20 December 2026, with a follow-up on 22 December. The primary Quick Edit series in Lightroom Classic 16.0 and local ForthTap 0.9.468 with module 0.9.468.1 ran on a single Mac. This archive supports checking the recorded measurements and the arithmetic. It excludes the app binaries, live input tool, original catalog, screenshots and private environment checks.
 
 ## Recalculate offline
 
@@ -36,6 +36,12 @@ The medians describe these scripted inputs on this build. Actual editing time, h
 The expanded example uses the additional-quick-edit CSVs and rotation.json alongside the primary results. This is a separate descriptive analysis. extra.py checks all usable pairs of Q2a, Q2b and Q3a plus two Q5a calibration pairs and the older Q5b pilots and Q6b measurements in quick-462.jsonl. Q5a and Q5b matched at the displayed +0.30 EV with underlying +0.300 and +0.297872 EV. The earlier series used 0.9.462 and a nominal 260 pt/s. We applied the same ±2% rule retrospectively. Q6b had ten usable pairs under this rule.
 
 For Q4a the December 18 archive supplied two Quick Edit and crop-corner pairs. The selected photo, initial angle of 0°, crop state and target of −5° ±0.2° define comparability for rotation. This is a different test from requesting an exact value on build 0.9.468. We retained both pairs in the archive's original matrix. Tonal settings do not enter this angle-only criterion. Frame boundaries were not verified. One additional native Angle slider observation is shown for reference only. The faster native crop-corner route is counted once. rotation.py checks the recorded input interval and final angle. Median times before rounding are 0.7575 s and 2.0485 s.
+
+## Follow-up of 22 December
+
+followup-2026-12-22-pairs.csv lists every calibration and formal slot of the follow-up, run on the same build 0.9.468. followup-2026-12-22-summary.csv gives each condition and its status. Two conditions met the rules and appear on the site. Q1a-360 repeats Q1a at 360 pt/s and kept 8 of 10 pairs. Q6b-S reaches the hidden brush Size slider with a short scroll at 180 pt/s and kept 10 of 10 pairs. Q1b-S, Q3b-S and Q6a at 360 pt/s were not confirmed and are not on the site.
+
+The rules match the primary test: two of three calibrations per side, ten formal slots, at least eight pairs, and the pace within ±2% on every segment. Q1a-360 used the Q1a routes. Q6b-S started at (448,330) on Bulk-009 with one mask. Lightroom moved to a blank point at (900,275), scrolled the panel and dragged Size from (1014,261) to (1042.3,261). Quick Edit moved to (487,330) with the Size key held. The CSVs keep each slot's outcome and input time; the event logs stay private. checks/check_numbers.py recomputes both rows from the pairs file.
 
 ## Copy, Previous and Auto Sync
 

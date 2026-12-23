@@ -7,15 +7,15 @@
 <meta name="site-kind" content="software">
 <title>Lightroom Classic benchmark methods and data | ForthTap</title>
 <meta name="description" content="Check ForthTap’s Lightroom Classic tests on Mac. See paired input timings, tolerances for rotation and masks, software builds and verification files.">
-<link rel="canonical" href="https://forthtap.com/benchmark-methodology">
-<link rel="alternate" hreflang="en" href="https://forthtap.com/benchmark-methodology">
-<link rel="alternate" hreflang="x-default" href="https://forthtap.com/benchmark-methodology">
+<link rel="canonical" href="https://forthtap.com/benchmark/method">
+<link rel="alternate" hreflang="en" href="https://forthtap.com/benchmark/method">
+<link rel="alternate" hreflang="x-default" href="https://forthtap.com/benchmark/method">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ForthTap">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Lightroom Classic benchmark methods and data | ForthTap">
 <meta property="og:description" content="Check ForthTap’s Lightroom Classic tests on Mac. See paired input timings, tolerances for rotation and masks, software builds and verification files.">
-<meta property="og:url" content="https://forthtap.com/benchmark-methodology">
+<meta property="og:url" content="https://forthtap.com/benchmark/method">
 <meta property="og:image" content="https://forthtap.com/assets/forthtap-social-v10.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,15 +24,439 @@
 <meta name="twitter:title" content="Lightroom Classic benchmark methods and data | ForthTap">
 <meta name="twitter:description" content="Check ForthTap’s Lightroom Classic tests on Mac. See paired input timings, tolerances for rotation and masks, software builds and verification files.">
 <meta name="twitter:image" content="https://forthtap.com/assets/forthtap-social-v10.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://forthtap.com/benchmark-methodology#page","url":"https://forthtap.com/benchmark-methodology","name":"Lightroom Classic benchmark methods and data | ForthTap","description":"Check ForthTap’s Lightroom Classic tests on Mac. See paired input timings, tolerances for rotation and masks, software builds and verification files.","inLanguage":"en","isPartOf":{"@id":"https://forthtap.com/#website"},"about":{"@id":"https://forthtap.com/#software","@type":"SoftwareApplication","name":"ForthTap","url":"https://forthtap.com/"},"mainEntity":{"@id":"https://forthtap.com/benchmark-methodology#data"}},{"@type":"Dataset","@id":"https://forthtap.com/benchmark-methodology#data","url":"https://forthtap.com/benchmark-methodology","name":"Lightroom Classic benchmark methods and data | ForthTap","description":"Check ForthTap’s Lightroom Classic tests on Mac. See paired input timings, tolerances for rotation and masks, software builds and verification files.","inLanguage":"en","creator":{"@type":"Organization","name":"ForthTap","url":"https://forthtap.com/"},"measurementTechnique":"Scripted input timing with medians for matched pairs.","variableMeasured":["ForthTap input time (s)","Lightroom Classic input time (s)"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/benchmark-data.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/pairs-2026-12-20-en.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/additional-quick-edit-en.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/copy-and-sync-2026-12-18-en.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://forthtap.com/rotation.json"},{"@type":"DataDownload","encodingFormat":"application/zip","contentUrl":"https://forthtap.com/forthtap-data-2026-12-20.zip"}]}]}</script>
-<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://forthtap.com/benchmark/method#page","url":"https://forthtap.com/benchmark/method","name":"Lightroom Classic benchmark methods and data | ForthTap","description":"Check ForthTap’s Lightroom Classic tests on Mac. See paired input timings, tolerances for rotation and masks, software builds and verification files.","inLanguage":"en","isPartOf":{"@id":"https://forthtap.com/#website"},"about":{"@id":"https://forthtap.com/#software","@type":"SoftwareApplication","name":"ForthTap","url":"https://forthtap.com/"},"mainEntity":{"@id":"https://forthtap.com/benchmark/method#data"}},{"@type":"Dataset","@id":"https://forthtap.com/benchmark/method#data","url":"https://forthtap.com/benchmark/method","name":"Lightroom Classic benchmark methods and data | ForthTap","description":"Check ForthTap’s Lightroom Classic tests on Mac. See paired input timings, tolerances for rotation and masks, software builds and verification files.","inLanguage":"en","creator":{"@type":"Organization","name":"ForthTap","url":"https://forthtap.com/"},"measurementTechnique":"Scripted input timing with medians for matched pairs.","variableMeasured":["ForthTap input time (s)","Lightroom Classic input time (s)"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/benchmark/MATRIX.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/benchmark/pairs-2026-12-20-en.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/benchmark/additional-quick-edit-en.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/benchmark/followup-2026-12-22-pairs.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://forthtap.com/benchmark/copy-and-sync-2026-12-18-en.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://forthtap.com/benchmark/rotation.json"},{"@type":"DataDownload","encodingFormat":"application/zip","contentUrl":"https://forthtap.com/benchmark/forthtap-data-2026-12-20.zip"}],"license":"https://creativecommons.org/licenses/by/4.0/"}]}</script>
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="benchmark.css">
+<style>.kicker{color:#4a5664!important}.real-note{background:#eef4fc;border-radius:14px;padding:14px 18px;color:#49576a}.real-note b{color:#17212e}.m-cta{margin:56px 0 28px;padding:28px;border-radius:20px;background:#f4f7fb;text-align:center}.m-cta h2{margin:0 0 6px;font-size:26px}.m-cta p{margin:6px auto 0;color:#49576a}.m-cta .btn{display:inline-flex;align-items:center;min-height:46px;margin-top:16px;padding:10px 26px;border-radius:999px;background:#086ed8;color:#fff;font-weight:600}.m-cta .btn:hover{background:#0762bf;text-decoration:none}.m-foot{display:flex;flex-direction:column;gap:6px}.m-foot small{color:#586473}#recheck .versions{color:#4a5664}#recheck .versions b{color:#17212e;font-weight:600}#recheck .versions a{display:inline;min-height:0;padding:0;margin:0}</style><style>.term{margin:18px 0 10px;border-radius:14px;overflow:hidden;background:#15171b;box-shadow:0 10px 30px #0b13201f}.term-bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#22252b}.term-bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.term-bar i+i{background:#febc2e}.term-bar i+i+i{background:#28c840}.term-bar span{margin-left:10px;font-size:12px;color:#9aa1ab}.term pre{margin:0;padding:16px 18px;overflow-x:auto;font:12.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#c9d1d9;white-space:pre}.term pre b{color:#fff;font-weight:600}.term pre em{font-style:normal;color:#5fd08a}.src-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:8px 0 0}</style>
+<style>
+.method .case-action { width: 1%; }
+.method th.case-action { text-align: center; }
+.method .case-toggle {
+  scroll-margin-top: 64px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 40px;
+  margin: -10px 0;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  font-weight: 600;
+  color: var(--link);
+}
+.method .case-toggle:focus-visible,
+.method .case-toggle[aria-expanded="true"] { background: #e2efff; }
+.method .case-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+@media (hover: hover) {
+  .method .case-toggle:hover { background: #e2efff; color: #054f9f; }
+}
+.method tr.case-notes { padding: 0; border-top: 0; }
+.method .case-notes td:first-child {
+  padding: 0;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink);
+  text-align: left;
+}
+.method .case-body {
+  /* Keep the columns in place when a description opens. */
+  contain: inline-size;
+  padding: 16px 20px 18px;
+  background: var(--field);
+}
+.method .case-body p, .method .case-body dd,
+.method .case-body dt, .method .case-body dl {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  max-width: none;
+  letter-spacing: normal;
+}
+.method .case-body dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 14px 0;
+}
+.method .case-body dt { font-weight: 650; margin-bottom: 3px; }
+.method .case-body dl > div:first-child dt { color: var(--link); }
+.method .case-body dd { color: var(--body); }
+.method .case-body .case-timing { font-size: 14px; color: var(--body); }
+.method .case-timing b { color: var(--ink); margin-right: .4em; }
+@media (max-width: 940px) {
+  .method tr[id] { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .method tr[id] td:nth-child(2), .method tr[id] td:nth-child(3) { grid-column: span 6; }
+  .method tr[id] td:nth-child(n+4) { grid-column: span 3; }
+  .method td.case-action { width: auto; align-self: center; justify-self: end; }
+  .method td.case-action::before { display: none; }
+  .method .case-toggle { min-height: 44px; margin: -10px 0; scroll-margin-top: 200px; }
+}
+@media (max-width: 415px) {
+  .method .case-toggle { font-size: 13px; padding: 0 5px; gap: 3px; }
+}
+@media (max-width: 640px) {
+  .method .case-body { padding: 14px; margin-bottom: 12px; }
+  .method .case-body dl { grid-template-columns: 1fr; gap: 12px; }
+}
+@media print {
+  .method .case-action { display: none; }
+  .method tr.case-notes[hidden] { display: table-row !important; }
+  .method tr[id] { break-after: avoid; }
+  .method tr.case-notes { break-inside: avoid; }
+}
+</style>
 </head>
 <body class="method">
-<header><a class="brand" href="https://forthtap.com/" aria-label="ForthTap home"><img src="assets/brand-96.png" width="35" height="35" alt="">ForthTap</a>
-<nav><a href="index.html">← Results</a><a href="MATRIX.csv" download>CSV ↓</a></nav></header>
-<main><div class="kicker">SCRIPTED TEST · 18–20 DEC 2026</div><h1>How we tested ForthTap in Lightroom Classic</h1><p>The ForthTap team measured scripted input in Lightroom Classic on Mac. Review the data, builds and tolerances for each group of tasks.</p><p class="setup-link"><a href="#additional">Rotation and additional tests</a><a href="#copy">Copy and Auto Sync</a><a href="#setup">Primary setup and AI models</a><a href="#recheck">Verification files</a></p><h2>Quick Edit primary test</h2><p class="key">Four of eleven conditions on build 0.9.468 met the original threshold. Ranges under the medians show the lowest and highest included values. The last column gives included pairs out of ten planned.</p><div class="wrap"><table aria-label="Input time in seconds"><thead><tr><th scope="col">Condition</th><th scope="col">Quick Edit, s</th><th scope="col">Slider, s</th><th scope="col">Delta, s</th><th scope="col">Delta, %</th><th scope="col">Pairs</th></tr></thead><tbody><tr id="Q1a"><td data-label=""><span class="id">Q1a</span><b>Exposure +0.30 EV</b><small>Slider visible</small></td><td data-label="Quick Edit, s">1.000<small>0.989–1.020</small></td><td data-label="Slider, s">2.780<small>2.773–2.789</small></td><td data-label="Delta, s">1.780</td><td data-label="Delta, %"><strong>64.02%</strong></td><td data-label="Pairs">9/10</td></tr><tr id="Q1b"><td data-label=""><span class="id">Q1b</span><b>Exposure +0.30 EV</b><small>Basic panel collapsed</small></td><td data-label="Quick Edit, s">0.995<small>0.974–1.024</small></td><td data-label="Slider, s">5.461<small>5.433–5.532</small></td><td data-label="Delta, s">4.466</td><td data-label="Delta, %"><strong>81.77%</strong></td><td data-label="Pairs">10/10</td></tr><tr id="Q3b"><td data-label=""><span class="id">Q3b</span><b>Tint +3</b><small>Basic panel collapsed</small></td><td data-label="Quick Edit, s">0.900<small>0.886–0.916</small></td><td data-label="Slider, s">5.267<small>5.243–5.276</small></td><td data-label="Delta, s">4.367</td><td data-label="Delta, %"><strong>82.91%</strong></td><td data-label="Pairs">8/10</td></tr><tr id="Q6a"><td data-label=""><span class="id">Q6a</span><b>Brush size 20 to 35</b><small>Slider visible</small></td><td data-label="Quick Edit, s">0.860<small>0.855–0.870</small></td><td data-label="Slider, s">3.560<small>3.544–3.583</small></td><td data-label="Delta, s">2.700</td><td data-label="Delta, %"><strong>75.84%</strong></td><td data-label="Pairs">10/10</td></tr></tbody></table></div><p class="key">In Q1a one Quick Edit attempt reached +0.16 EV. In Q3b one reached +1 and another failed the reset check. The corresponding pairs were excluded on both sides.</p><details id="coverage"><summary>The other seven primary conditions</summary><ul><li><b>Q2a, Q2b</b> · Temperature +20. Five and four pairs qualified. Three Quick Edit attempts missed the target in each condition.</li><li><b>Q3a</b> · Tint +3 with Basic open. Four pairs qualified and three Quick Edit attempts missed.</li><li><b>Q4a</b> · Rotation −5°. The movement increment in this setup prevented an exact match.</li><li><b>Q5a, Q5b</b> · Mask exposure +0.30 EV. Exact-value and slider position checks failed. The hidden control lacked a repeatable reveal path.</li><li><b>Q6b</b> · Brush size with the slider hidden. A panel layout check stopped the test before formal trials.</li></ul></details><h2>How pointer travel affects the result</h2><p>In Q1a the pointer moved 60 points with Quick Edit and about 457 points with the Exposure slider. In Lightroom, reaching the slider took a median of 2.51 s. Median total input time was 2.78 s. Starting closer to the slider could narrow the gap.</p><h2 id="method">Method and tolerances</h2><ol><li>Each pair used the same starting settings and target. The Lightroom block ran first with ForthTap disabled, followed by Quick Edit. This fixed order could affect timings.</li><li>We planned three calibrations per side. At least two passes on each side were required to proceed to ten numbered pairs. Reporting times required at least eight valid pairs out of ten. A series could stop after three lost pairs. Slots were never replaced.</li><li>Quick Edit used a held key and pointer motion over the photo. Lightroom used a pointer move to the slider and a drag. We checked exact starting and ending values, protected settings and reset. For Tint we also checked Temperature. Brush size was read from the interface. Image quality and rendered color were outside the test.</li><li>The pointer started over the photo. Pace was 180 pt/s ±2% on each segment and overall, with steps up to 16 points and a final hold of at least 100 ms. Timings included at least 480 ms for Quick Edit activation and a 250 ms wait after opening Basic in the Lightroom route.</li><li>Timing ran from input start to the last release. Setup, visual search, post-release processing, verification and reset were outside the timer. Medians exclude misses and corrections.</li><li>Each side uses the median of the same pair IDs. The difference is the Lightroom median minus the Quick Edit median. Divide by the Lightroom median and multiply by 100 for the percentage. We round only for display. Ranges show observed variation. We did not estimate statistical uncertainty.</li></ol><section id="setup"><h2>Primary setup and AI models</h2><dl class="specs"><div><dt>Computer</dt><dd>MacBook Air (MacBookAir10,1), Apple M1, 8-core CPU, 7-core GPU, 8 GB memory</dd></div><div><dt>System and editor</dt><dd>macOS 27.0.1 (26A434) · Adobe Lightroom Classic 16.0</dd></div><div><dt>Built-in display</dt><dd>Retina at 2560 × 1600 pixels. Workspace of 1280 × 800 points.</dd></div><div><dt>Test catalog</dt><dd>121 synthetic JPEGs, each 600 × 420 pixels. Basic used Bulk-000. Brush size used Bulk-009 with one mask.</dd></div><div><dt>ForthTap</dt><dd>Test build 0.9.468 · plug-in 0.9.468.1 · commit 9a48d6b</dd></div><div><dt>Pointer origin</dt><dd>Exposure and Tint (629, 330), brush (448, 330), in screen points.</dd></div><div><dt>OpenAI Dot</dt><dd>Default model. Dot managed the test catalog and ran the scenarios. The logs omit the exact model ID.</dd></div><div><dt>OpenAI Codex</dt><dd>GPT-6.3 Astra (gpt-6.3-astra). Codex checked the method and measurement logs.</dd></div></dl><p id="ai-role">Dot and Codex assisted with the test. Local scripts issued and timed the inputs on the Mac. Timing excludes AI response latency.</p></section><section id="additional"><h2>Additional Quick Edit comparisons</h2><p>The expanded estimate also uses all pairs in these series with matching starts and outcomes within the stated tolerances. We applied these rules after data collection and kept the primary threshold unchanged. The last column counts included pairs.</p><div class="wrap"><table aria-label="Additional timings"><thead><tr><th scope="col">Condition</th><th scope="col">ForthTap, s</th><th scope="col">Lightroom, s</th><th scope="col">Delta, s</th><th scope="col">Delta, %</th><th scope="col">Pairs</th></tr></thead><tbody><tr class="" id="Q2a"><td data-label=""><span class="id">Q2a</span><b>Temperature +20</b><small>Slider visible · 0.9.468</small></td><td data-label="ForthTap, s">1.854<small>1.825–1.914</small></td><td data-label="Lightroom, s">2.904<small>2.891–2.907</small></td><td data-label="Delta, s">1.050</td><td data-label="Delta, %"><strong>36.15%</strong></td><td data-label="Pairs">5</td></tr><tr class="" id="Q2b"><td data-label=""><span class="id">Q2b</span><b>Temperature +20</b><small>Slider hidden · 0.9.468</small></td><td data-label="ForthTap, s">1.844<small>1.826–1.861</small></td><td data-label="Lightroom, s">5.186<small>5.178–5.187</small></td><td data-label="Delta, s">3.341</td><td data-label="Delta, %"><strong>64.43%</strong></td><td data-label="Pairs">4</td></tr><tr class="" id="Q3a"><td data-label=""><span class="id">Q3a</span><b>Tint +3</b><small>Slider visible · 0.9.468</small></td><td data-label="ForthTap, s">0.908<small>0.877–0.916</small></td><td data-label="Lightroom, s">2.733<small>2.718–2.735</small></td><td data-label="Delta, s">1.825</td><td data-label="Delta, %"><strong>66.77%</strong></td><td data-label="Pairs">4</td></tr><tr class="" id="Q4a"><td data-label=""><span class="id">Q4a</span><b>Rotation near −5°</b><small>Quick Edit and crop corner</small></td><td data-label="ForthTap, s">0.7575<small>0.748–0.767</small></td><td data-label="Lightroom, s">2.0485<small>2.048–2.049</small></td><td data-label="Delta, s">1.291</td><td data-label="Delta, %"><strong>63.02%</strong></td><td data-label="Pairs">2</td></tr><tr class="" id="Q5a"><td data-label=""><span class="id">Q5a</span><b>Mask exposure +0.30 EV</b><small>Slider visible · 0.9.468</small></td><td data-label="ForthTap, s">0.986<small>0.983–0.988</small></td><td data-label="Lightroom, s">3.758<small>3.757–3.759</small></td><td data-label="Delta, s">2.772</td><td data-label="Delta, %"><strong>73.77%</strong></td><td data-label="Pairs">2</td></tr><tr class="" id="Q5b"><td data-label=""><span class="id">Q5b</span><b>Mask exposure +0.30 EV</b><small>Slider hidden · 0.9.462</small></td><td data-label="ForthTap, s">0.888<small>0.879–0.896</small></td><td data-label="Lightroom, s">3.016<small>3.016–3.016</small></td><td data-label="Delta, s">2.128</td><td data-label="Delta, %"><strong>70.57%</strong></td><td data-label="Pairs">2</td></tr><tr class="" id="Q6b"><td data-label=""><span class="id">Q6b</span><b>Brush size 20 to 35</b><small>Slider hidden · 0.9.462</small></td><td data-label="ForthTap, s">0.799<small>0.787–0.812</small></td><td data-label="Lightroom, s">2.854<small>2.847–2.888</small></td><td data-label="Delta, s">2.055</td><td data-label="Delta, %"><strong>72.01%</strong></td><td data-label="Pairs">10</td></tr></tbody></table></div><h3>Crop and rotation</h3><p>The December 18 test began at 0° on Bulk-001. Each pair required the same selected photo, initial angle and crop state. We timed the sequence from the first key press to the final key release, targeting −5° within ±0.2°. This test checked rotation only. Crop boundaries were not verified.</p><p>Across two pairs, Quick Edit reached −5.12° and −4.80°. Dragging Lightroom’s crop corner reached −5.04° and −4.92°. An additional Lightroom Angle slider test reached −5.16° in 3.094 s. We used the faster native route, dragging the corner, and counted each rotation once. A 0.2° difference equals 2.5 pt of Quick Edit mouse travel, about 0.014 s per rotation.</p><h3>Color, masks and brush size</h3><p>Temperature +20, Tint +3 and brush size 20 to 35 required exact values. For mask exposure both routes displayed +0.30 EV. The underlying values were +0.300 and +0.297872 EV, within half a display increment (±0.005 EV).</p><p>Q5a uses two calibration pairs. Q5b uses two earlier pilot pairs and Q6b uses earlier formal measurements. Both earlier conditions used ForthTap 0.9.462 at 260 pt/s. We applied the same ±2% speed tolerance as for 0.9.468 at 180 pt/s. Each row uses a single series.</p></section><section id="copy"><h2>Copying and synchronization</h2><p>For each copy task, the December 18 archive preserves three pairs. S and A compare toolbar controls with Sync, SH compares Selective Copy with Sync, and P1 measures travel to Previous. Timing runs between the first and last recorded input events. P1 ends at mouse-down.</p><p>Auto Sync used build 0.9.461 with the pointer set to 260 pt/s. We checked for +0.80 EV on each of 15 photos, an unchanged set of protected settings and the expected final switch position. We used all pairs passing on both sides out of five per condition.</p><div class="wrap"><table aria-label="Copying and sync"><thead><tr><th scope="col">Condition</th><th scope="col">ForthTap, s</th><th scope="col">Lightroom, s</th><th scope="col">Delta, s</th><th scope="col">Delta, %</th><th scope="col">Pairs</th></tr></thead><tbody><tr class="" id="S1"><td data-label=""><span class="id">S1</span><b>Exposure and temperature</b><small>Both settings selected in Sync</small></td><td data-label="ForthTap, s">0.367<small>0.365–0.367</small></td><td data-label="Lightroom, s">1.323<small>1.171–1.361</small></td><td data-label="Delta, s">0.956</td><td data-label="Delta, %"><strong>72.26%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="S2"><td data-label=""><span class="id">S2</span><b>Exposure and temperature</b><small>Nothing selected in Sync</small></td><td data-label="ForthTap, s">0.368<small>0.367–0.368</small></td><td data-label="Lightroom, s">3.158<small>2.999–3.171</small></td><td data-label="Delta, s">2.790</td><td data-label="Delta, %"><strong>88.35%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="S3"><td data-label=""><span class="id">S3</span><b>Exposure and temperature</b><small>Change a partial selection in Sync</small></td><td data-label="ForthTap, s">0.368<small>0.367–0.368</small></td><td data-label="Lightroom, s">3.147<small>3.147–3.156</small></td><td data-label="Delta, s">2.779</td><td data-label="Delta, %"><strong>88.31%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="S4"><td data-label=""><span class="id">S4</span><b>Exposure and temperature</b><small>Almost everything selected in Sync</small></td><td data-label="ForthTap, s">0.368<small>0.367–0.369</small></td><td data-label="Lightroom, s">3.466<small>3.457–3.475</small></td><td data-label="Delta, s">3.098</td><td data-label="Delta, %"><strong>89.38%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="A1"><td data-label=""><span class="id">A1</span><b>All settings</b><small>All settings selected in Sync</small></td><td data-label="ForthTap, s">0.335<small>0.334–0.336</small></td><td data-label="Lightroom, s">1.342<small>1.161–1.357</small></td><td data-label="Delta, s">1.007</td><td data-label="Delta, %"><strong>75.04%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="A2"><td data-label=""><span class="id">A2</span><b>All settings</b><small>Click Check All in Sync</small></td><td data-label="ForthTap, s">0.336<small>0.335–0.337</small></td><td data-label="Lightroom, s">2.646<small>2.643–2.649</small></td><td data-label="Delta, s">2.310</td><td data-label="Delta, %"><strong>87.30%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="P1"><td data-label=""><span class="id">P1</span><b>Time to reach the button</b><small>Same starting point, one click</small></td><td data-label="ForthTap, s">0.368<small>0.367–0.368</small></td><td data-label="Lightroom, s">0.465<small>0.465–0.465</small></td><td data-label="Delta, s">0.097</td><td data-label="Delta, %"><strong>20.86%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="SH2a"><td data-label=""><span class="id">SH2a</span><b>The entire Basic panel</b><small>Settings selected in Sync</small></td><td data-label="ForthTap, s">0.613<small>0.611–0.613</small></td><td data-label="Lightroom, s">1.373<small>1.360–1.374</small></td><td data-label="Delta, s">0.760</td><td data-label="Delta, %"><strong>55.35%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="SH2b"><td data-label=""><span class="id">SH2b</span><b>The entire Basic panel</b><small>Change the selection in Sync</small></td><td data-label="ForthTap, s">0.613<small>0.612–0.614</small></td><td data-label="Lightroom, s">3.485<small>3.481–3.487</small></td><td data-label="Delta, s">2.872</td><td data-label="Delta, %"><strong>82.41%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="SH3a"><td data-label=""><span class="id">SH3a</span><b>Six Tone settings</b><small>Settings selected in Sync</small></td><td data-label="ForthTap, s">0.438<small>0.437–0.439</small></td><td data-label="Lightroom, s">1.352<small>1.174–1.366</small></td><td data-label="Delta, s">0.914</td><td data-label="Delta, %"><strong>67.60%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="SH3b"><td data-label=""><span class="id">SH3b</span><b>Six Tone settings</b><small>Change the selection in Sync</small></td><td data-label="ForthTap, s">0.439<small>0.436–0.501</small></td><td data-label="Lightroom, s">4.464<small>4.293–4.489</small></td><td data-label="Delta, s">4.025</td><td data-label="Delta, %"><strong>90.17%</strong></td><td data-label="Pairs">3</td></tr><tr class="" id="AS1a"><td data-label=""><span class="id">AS1a</span><b>Auto Sync already on</b><small>Exposure slider visible</small></td><td data-label="ForthTap, s">2.501<small>2.499–2.503</small></td><td data-label="Lightroom, s">2.502<small>2.499–2.504</small></td><td data-label="Delta, s">0.001</td><td data-label="Delta, %"><strong>0.04%</strong></td><td data-label="Pairs">5</td></tr><tr class="loss" id="AS1b"><td data-label=""><span class="id">AS1b</span><b>Auto Sync already on</b><small>Exposure slider hidden</small></td><td data-label="ForthTap, s">4.388<small>4.332–4.438</small></td><td data-label="Lightroom, s">4.337<small>4.320–4.342</small></td><td data-label="Delta, s">−0.051</td><td data-label="Delta, %"><strong>−1.18%</strong></td><td data-label="Pairs">5</td></tr><tr class="" id="AS2a"><td data-label=""><span class="id">AS2a</span><b>Leave Auto Sync on</b><small>Exposure slider visible</small></td><td data-label="ForthTap, s">2.673<small>2.664–2.702</small></td><td data-label="Lightroom, s">2.806<small>2.801–2.821</small></td><td data-label="Delta, s">0.133</td><td data-label="Delta, %"><strong>4.76%</strong></td><td data-label="Pairs">4</td></tr><tr class="" id="AS2b"><td data-label=""><span class="id">AS2b</span><b>Leave Auto Sync on</b><small>Exposure slider hidden</small></td><td data-label="ForthTap, s">4.557<small>4.538–4.584</small></td><td data-label="Lightroom, s">4.965<small>4.957–4.983</small></td><td data-label="Delta, s">0.408</td><td data-label="Delta, %"><strong>8.22%</strong></td><td data-label="Pairs">5</td></tr><tr class="" id="AS2ta"><td data-label=""><span class="id">AS2ta</span><b>Switch on for one edit</b><small>Exposure slider visible</small></td><td data-label="ForthTap, s">3.178<small>3.153–3.271</small></td><td data-label="Lightroom, s">4.168<small>4.146–4.263</small></td><td data-label="Delta, s">0.990</td><td data-label="Delta, %"><strong>23.75%</strong></td><td data-label="Pairs">5</td></tr><tr class="" id="AS2tb"><td data-label=""><span class="id">AS2tb</span><b>Switch on for one edit</b><small>Exposure slider hidden</small></td><td data-label="ForthTap, s">5.088<small>5.011–5.160</small></td><td data-label="Lightroom, s">6.376<small>6.320–6.533</small></td><td data-label="Delta, s">1.288</td><td data-label="Delta, %"><strong>20.20%</strong></td><td data-label="Pairs">5</td></tr></tbody></table></div><p>Copy checks used the archived recipients and settings. The third SH3b pair had different field sets, so we compared common fields. The final recorded input could include releasing Shift. Exact builds for archived copying and rotation tests are unknown.</p><p>Timing through verification includes the wait after input. In A1 it took 2.435 s with ForthTap and 1.884 s in Lightroom. P1 took 1.285 s and 0.991 s respectively. A negative table value favors Lightroom.</p></section><section id="recheck"><h2>How to check the figures</h2><p>In the paired CSV, filter by task ID and status “Included”. Take the median of each time column separately. The archive includes redacted records, a calculation script and synthetic JPEGs.</p><div class="files"><a href="pairs-2026-12-20-en.csv" download>Primary pairs (CSV)</a><a href="MATRIX.csv" download>Quick Edit plan (CSV)</a><a href="additional-quick-edit-en.csv" download>Additional pairs (CSV)</a><a href="copy-and-sync-2026-12-18-en.csv" download>Copy and Auto Sync (CSV)</a><a href="rotation.json" download>Rotation (JSON)</a><a href="forthtap-data-2026-12-20.zip" download>Verification files (ZIP)</a></div><p class="key">Repeating the measurement requires matching software versions, catalog state, panel layout and input runner. The archive excludes the applications and prepared catalog. A newer version gives a separate result.</p></section><details class="ai-guide" id="verify-with-ai"><summary>How to verify the primary Quick Edit test with AI</summary>
+<header><a class="brand" href="/" aria-label="ForthTap home"><img src="/assets/brand-96.png" width="35" height="35" alt="">ForthTap</a>
+<nav><a href="./">← Results</a><a href="/">Home</a><a href="MATRIX.csv" download>CSV ↓</a></nav></header>
+<main><div class="kicker">SCRIPTED TEST · 18–20 DEC 2026</div><h1>How we tested ForthTap in Lightroom Classic</h1><p>The ForthTap team measured scripted input in Lightroom Classic on Mac. Review the data, builds and tolerances for each group of tasks.</p><p class="real-note"><b>Scripted input.</b> The script moved straight to each control. Time spent looking for a panel, slider or box is not measured.</p><p class="setup-link"><a href="#additional">Rotation and additional tests</a><a href="#copy">Copy and Auto Sync</a><a href="#setup">Primary setup and AI models</a><a href="#recheck">Verification files</a></p><h2>Quick Edit primary test</h2><p class="key">Four of eleven conditions on build 0.9.468 met the original threshold. Ranges under the medians show the lowest and highest included values. The last column gives included pairs out of ten planned.</p><div class="wrap"><table aria-label="Input time in seconds"><thead><tr><th scope="col">Condition</th><th scope="col">Quick Edit, s</th><th scope="col">Slider, s</th><th scope="col">Delta, s</th><th scope="col">Delta, %</th><th scope="col">Pairs</th><th scope="col" class="case-action">Method</th></tr></thead><tbody><tr id="Q1a"><td data-label=""><span class="id">Q1a</span><b>Exposure +0.30 EV</b><small>Slider visible</small></td><td data-label="Quick Edit, s">1.000<small>0.989–1.020</small></td><td data-label="Slider, s">2.780<small>2.773–2.789</small></td><td data-label="Delta, s">1.780</td><td data-label="Delta, %"><strong>64.02%</strong></td><td data-label="Pairs">9/10</td><td class="case-action"><button hidden class="case-toggle" id="how-Q1a" type="button" aria-expanded="false" aria-controls="notes-Q1a" aria-label="Details for Q1a · Exposure +0.30 EV">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q1a">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.30 EV. The slider was visible and the pointer started over the photo.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold W, move the pointer 60 points to the right over the photo, then release W.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move from the photo to the Exposure slider and drag it to the right. The pointer travels about 457 points in total.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 180 pt/s, including Quick Edit activation. We excluded one pair because Quick Edit reached only +0.16 EV.</p>
+  </div>
+</td></tr>
+<tr id="Q1b"><td data-label=""><span class="id">Q1b</span><b>Exposure +0.30 EV</b><small>Basic panel collapsed</small></td><td data-label="Quick Edit, s">0.995<small>0.974–1.024</small></td><td data-label="Slider, s">5.461<small>5.433–5.532</small></td><td data-label="Delta, s">4.466</td><td data-label="Delta, %"><strong>81.77%</strong></td><td data-label="Pairs">10/10</td><td class="case-action"><button hidden class="case-toggle" id="how-Q1b" type="button" aria-expanded="false" aria-controls="notes-Q1b" aria-label="Details for Q1b · Exposure +0.30 EV">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q1b">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.30 EV with the Basic panel closed. Both runs started with the pointer over the photo.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold W, move the pointer 60 points to the right over the photo, then release W. The panel stays closed.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move to the Basic panel, expand it, wait 0.25 s for the controls to appear, then drag Exposure to the right.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 180 pt/s. This includes opening the panel in Lightroom and activating Quick Edit in ForthTap.</p>
+  </div>
+</td></tr>
+<tr id="Q3b"><td data-label=""><span class="id">Q3b</span><b>Tint +3</b><small>Basic panel collapsed</small></td><td data-label="Quick Edit, s">0.900<small>0.886–0.916</small></td><td data-label="Slider, s">5.267<small>5.243–5.276</small></td><td data-label="Delta, s">4.367</td><td data-label="Delta, %"><strong>82.91%</strong></td><td data-label="Pairs">8/10</td><td class="case-action"><button hidden class="case-toggle" id="how-Q3b" type="button" aria-expanded="false" aria-controls="notes-Q3b" aria-label="Details for Q3b · Tint +3">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q3b">
+  <div class="case-body">
+    <p>Change Tint from 0 to +3 while keeping Temperature unchanged. The Basic panel started closed.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Q, move the pointer 34 points straight up over the photo, then release Q. The panel stays closed.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move to the Basic panel, expand it, wait 0.25 s for the controls to appear, then drag Tint to the right.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 180 pt/s. We checked both white balance values and the reset separately. Eight pairs passed.</p>
+  </div>
+</td></tr>
+<tr id="Q6a"><td data-label=""><span class="id">Q6a</span><b>Brush size 20 to 35</b><small>Slider visible</small></td><td data-label="Quick Edit, s">0.860<small>0.855–0.870</small></td><td data-label="Slider, s">3.560<small>3.544–3.583</small></td><td data-label="Delta, s">2.700</td><td data-label="Delta, %"><strong>75.84%</strong></td><td data-label="Pairs">10/10</td><td class="case-action"><button hidden class="case-toggle" id="how-Q6a" type="button" aria-expanded="false" aria-controls="notes-Q6a" aria-label="Details for Q6a · Brush size 20 to 35">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q6a">
+  <div class="case-body">
+    <p>Increase brush Size from 20 to 35 on an existing mask. The pointer started over the photo with the Size slider in view.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Z, move the pointer 39 points to the right over the photo, then release Z.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move the pointer to the Size slider, drag it to the right until it reads 35, then release the mouse button.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 180 pt/s. We read the final size in Lightroom afterward. Neither route painted a stroke.</p>
+  </div>
+</td></tr>
+</tbody></table></div><p class="key">In Q1a one Quick Edit attempt reached +0.16 EV. In Q3b one reached +1 and another failed the reset check. The corresponding pairs were excluded on both sides.</p><details id="coverage"><summary>The other seven primary conditions</summary><ul><li><b>Q2a, Q2b</b> · Temperature +20. Five and four pairs qualified. Three Quick Edit attempts missed the target in each condition.</li><li><b>Q3a</b> · Tint +3 with Basic open. Four pairs qualified and three Quick Edit attempts missed.</li><li><b>Q4a</b> · Rotation −5°. The movement increment in this setup prevented an exact match.</li><li><b>Q5a, Q5b</b> · Mask exposure +0.30 EV. Exact-value and slider position checks failed. The hidden control lacked a repeatable reveal path.</li><li><b>Q6b</b> · Brush size with the slider hidden. A panel layout check stopped the test before formal trials.</li></ul></details><h2>How pointer travel affects the result</h2><p>In Q1a the pointer moved 60 points with Quick Edit and about 457 points with the Exposure slider. In Lightroom, reaching the slider took a median of 2.51 s. Median total input time was 2.78 s. Starting closer to the slider could narrow the gap.</p><h2 id="method">Method and tolerances</h2><ol><li>Each pair used the same starting settings and target. The Lightroom block ran first with ForthTap disabled, followed by Quick Edit. This fixed order could affect timings.</li><li>We planned three calibrations per side. At least two passes on each side were required to proceed to ten numbered pairs. Reporting times required at least eight valid pairs out of ten. A series could stop after three lost pairs. Slots were never replaced.</li><li>Quick Edit used a held key and pointer motion over the photo. Lightroom used a pointer move to the slider and a drag. We checked exact starting and ending values, protected settings and reset. For Tint we also checked Temperature. Brush size was read from the interface. Image quality and rendered color were outside the test.</li><li>The pointer started over the photo. Pace was 180 pt/s ±2% on each segment and overall, with steps up to 16 points and a final hold of at least 100 ms. Timings included at least 480 ms for Quick Edit activation and a 250 ms wait after opening Basic in the Lightroom route.</li><li>Timing ran from input start to the last release. Setup, visual search, post-release processing, verification and reset were outside the timer. Medians exclude misses and corrections.</li><li>Each side uses the median of the same pair IDs. The difference is the Lightroom median minus the Quick Edit median. Divide by the Lightroom median and multiply by 100 for the percentage. We round only for display. Ranges show observed variation. We did not estimate statistical uncertainty.</li></ol><section id="setup"><h2>Primary setup and AI models</h2><dl class="specs"><div><dt>Computer</dt><dd>MacBook Air (MacBookAir10,1), Apple M1, 8-core CPU, 7-core GPU, 8 GB memory</dd></div><div><dt>System and editor</dt><dd>macOS 27.0.1 (26A434) · Adobe Lightroom Classic 16.0</dd></div><div><dt>Built-in display</dt><dd>Retina at 2560 × 1600 pixels. Workspace of 1280 × 800 points.</dd></div><div><dt>Test catalog</dt><dd>121 synthetic JPEGs, each 600 × 420 pixels. Basic used Bulk-000. Brush size used Bulk-009 with one mask.</dd></div><div><dt>ForthTap</dt><dd>Test build 0.9.468 · plug-in 0.9.468.1 · commit 9a48d6b</dd></div><div><dt>Public release</dt><dd>ForthTap 0.9.472 of 23 December 2026 has every feature we tested. We have not repeated the timings on it.</dd></div><div><dt>Pointer origin</dt><dd>Exposure and Tint (629, 330), brush (448, 330), in screen points.</dd></div><div><dt>OpenAI Dot</dt><dd>Default model. Dot managed the test catalog and ran the scenarios. The logs omit the exact model ID.</dd></div><div><dt>OpenAI Codex</dt><dd>GPT-6.3 Astra (gpt-6.3-astra). Codex checked the method and measurement logs.</dd></div></dl><p id="ai-role">Dot and Codex assisted with the test. Local scripts issued and timed the inputs on the Mac. Timing excludes AI response latency.</p></section><section id="quick-follow-up"><h2 id="follow-up-heading">Quick Edit follow-up · 22 December 2026</h2><p class="key">ForthTap 0.9.468. Each row uses the same pointer speed on both sides. We timed each action from the first input to the last release, excluding verification and reset. Differences use unrounded medians.</p><div class="wrap"><table aria-labelledby="follow-up-heading"><thead><tr><th scope="col">Condition</th><th scope="col">Quick Edit, s</th><th scope="col">Slider, s</th><th scope="col">Delta, s</th><th scope="col">Delta, %</th><th scope="col">Pairs</th><th scope="col" class="case-action">Method</th></tr></thead><tbody><tr id="Q1a-360"><td data-label=""><span class="id">Q1a</span><b>Exposure +0.30 EV</b><small>Exposure slider visible · 360 pt/s</small></td><td data-label="Quick Edit, s">0.838<small>0.824–0.966</small></td><td data-label="Slider, s">1.500<small>1.487–1.507</small></td><td data-label="Delta, s">0.662</td><td data-label="Delta, %"><strong>44.13%</strong></td><td data-label="Pairs">8/10</td><td class="case-action"><button hidden class="case-toggle" id="how-Q1a-360" type="button" aria-expanded="false" aria-controls="notes-Q1a-360" aria-label="Details for Q1a-360 · Exposure +0.30 EV">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q1a-360">
+  <div class="case-body">
+    <p>Repeat the visible Exposure test from 0 to +0.30 EV at twice the original pointer speed. Both runs started over the photo.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold W, move the pointer 60 points to the right over the photo, then release W.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move from the photo to the Exposure slider and drag it to the right. The pointer travels about 457 points in total.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 360 pt/s on both sides. Eight pairs qualified. The 180 pt/s results appear separately in the primary test.</p>
+  </div>
+</td></tr>
+<tr id="Q6b-S"><td data-label=""><span class="id">Q6b-S</span><b>Brush size 20 to 35</b><small>Size slider hidden, short scroll · 180 pt/s</small></td><td data-label="Quick Edit, s">0.868<small>0.850–0.879</small></td><td data-label="Slider, s">3.973<small>3.922–3.983</small></td><td data-label="Delta, s">3.106</td><td data-label="Delta, %"><strong>78.16%</strong></td><td data-label="Pairs">10/10</td><td class="case-action"><button hidden class="case-toggle" id="how-Q6b-S" type="button" aria-expanded="false" aria-controls="notes-Q6b-S" aria-label="Details for Q6b-S · Brush size 20 to 35">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q6b-S">
+  <div class="case-body">
+    <p>Increase brush Size from 20 to 35. The Size slider was just out of view in the mask panel.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Z, move the pointer 39 points to the right over the photo, then release Z. The panel stays in place.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move to an empty part of the panel, scroll once to reveal Size, then drag the slider to 35.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 180 pt/s, including the short scroll. We checked Size and restored the panel position afterward.</p>
+  </div>
+</td></tr>
+</tbody></table></div><p class="key">Three other conditions fell below the eight-pair threshold. With the shorter route at 180 pt/s, 4/10 pairs qualified for hidden Exposure and 3/10 for hidden Tint. With Size visible at 360 pt/s, 4/10 qualified.</p></section><section id="additional"><h2>Additional Quick Edit comparisons</h2><p>The expanded estimate also uses all pairs in these series with matching starts and outcomes within the stated tolerances. We applied these rules after data collection and kept the primary threshold unchanged. The last column counts included pairs.</p><div class="wrap"><table aria-label="Additional timings"><thead><tr><th scope="col">Condition</th><th scope="col">ForthTap, s</th><th scope="col">Lightroom, s</th><th scope="col">Delta, s</th><th scope="col">Delta, %</th><th scope="col">Pairs</th><th scope="col" class="case-action">Method</th></tr></thead><tbody><tr class="" id="Q2a"><td data-label=""><span class="id">Q2a</span><b>Temperature +20</b><small>Slider visible · 0.9.468</small></td><td data-label="ForthTap, s">1.854<small>1.825–1.914</small></td><td data-label="Lightroom, s">2.904<small>2.891–2.907</small></td><td data-label="Delta, s">1.050</td><td data-label="Delta, %"><strong>36.15%</strong></td><td data-label="Pairs">5</td><td class="case-action"><button hidden class="case-toggle" id="how-Q2a" type="button" aria-expanded="false" aria-controls="notes-Q2a" aria-label="Details for Q2a · Temperature +20">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q2a">
+  <div class="case-body">
+    <p>Warm a JPEG by moving Temperature from 0 to +20 on its relative scale. The Temperature slider was visible.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Q, move the pointer 204 points to the right over the photo, then release Q.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move from the photo to the Temperature slider in Basic, then drag it to the right to +20.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 180 pt/s. Five pairs reached the target on both sides, below the eight required for the primary test.</p>
+  </div>
+</td></tr>
+<tr class="" id="Q2b"><td data-label=""><span class="id">Q2b</span><b>Temperature +20</b><small>Slider hidden · 0.9.468</small></td><td data-label="ForthTap, s">1.844<small>1.826–1.861</small></td><td data-label="Lightroom, s">5.186<small>5.178–5.187</small></td><td data-label="Delta, s">3.341</td><td data-label="Delta, %"><strong>64.43%</strong></td><td data-label="Pairs">4</td><td class="case-action"><button hidden class="case-toggle" id="how-Q2b" type="button" aria-expanded="false" aria-controls="notes-Q2b" aria-label="Details for Q2b · Temperature +20">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q2b">
+  <div class="case-body">
+    <p>Warm a JPEG by moving Temperature from 0 to +20 on its relative scale. The Basic panel started closed.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Q, move the pointer 204 points to the right over the photo, then release Q. The Basic panel stays closed.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move to the Basic panel, expand it, wait 0.25 s for the controls to appear, then drag Temperature to the right.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 180 pt/s. Four pairs reached the target on both sides, below the eight required for the primary test.</p>
+  </div>
+</td></tr>
+<tr class="" id="Q3a"><td data-label=""><span class="id">Q3a</span><b>Tint +3</b><small>Slider visible · 0.9.468</small></td><td data-label="ForthTap, s">0.908<small>0.877–0.916</small></td><td data-label="Lightroom, s">2.733<small>2.718–2.735</small></td><td data-label="Delta, s">1.825</td><td data-label="Delta, %"><strong>66.77%</strong></td><td data-label="Pairs">4</td><td class="case-action"><button hidden class="case-toggle" id="how-Q3a" type="button" aria-expanded="false" aria-controls="notes-Q3a" aria-label="Details for Q3a · Tint +3">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q3a">
+  <div class="case-body">
+    <p>Change Tint from 0 to +3 without changing Temperature. The Tint slider was visible in the Basic panel.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Q, move the pointer 34 points straight up over the photo, then release Q.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move from the photo to the Tint slider and drag it to the right to +3.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 180 pt/s. We checked both white balance values afterward. Four pairs qualified, below the eight required for the primary test.</p>
+  </div>
+</td></tr>
+<tr class="" id="Q4a"><td data-label=""><span class="id">Q4a</span><b>Rotation near −5°</b><small>Quick Edit and crop corner</small></td><td data-label="ForthTap, s">0.7575<small>0.748–0.767</small></td><td data-label="Lightroom, s">2.0485<small>2.048–2.049</small></td><td data-label="Delta, s">1.291</td><td data-label="Delta, %"><strong>63.02%</strong></td><td data-label="Pairs">2</td><td class="case-action"><button hidden class="case-toggle" id="how-Q4a" type="button" aria-expanded="false" aria-controls="notes-Q4a" aria-label="Details for Q4a · Rotation near −5°">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q4a">
+  <div class="case-body">
+    <p>Rotate the same photo from 0° to about −5°. Each run began with Crop closed and the same starting crop.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold the Quick Edit straighten key, move the pointer vertically over the image, then release the key.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Crop, drag just outside a corner to rotate the photo, then close Crop. This was quicker than using the Angle slider in our test.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first key press through the final key release. We accepted angles within 0.2° of the target. We did not check the final crop edges.</p>
+  </div>
+</td></tr>
+<tr class="" id="Q5a"><td data-label=""><span class="id">Q5a</span><b>Mask exposure +0.30 EV</b><small>Slider visible · 0.9.468</small></td><td data-label="ForthTap, s">0.986<small>0.983–0.988</small></td><td data-label="Lightroom, s">3.758<small>3.757–3.759</small></td><td data-label="Delta, s">2.772</td><td data-label="Delta, %"><strong>73.77%</strong></td><td data-label="Pairs">2</td><td class="case-action"><button hidden class="case-toggle" id="how-Q5a" type="button" aria-expanded="false" aria-controls="notes-Q5a" aria-label="Details for Q5a · Mask exposure +0.30 EV">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q5a">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.30 EV on the selected brush mask only. The mask’s Exposure slider was visible.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold W, move the pointer 60 points to the right over the photo, then release W. Quick Edit adjusts the selected mask.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move from the photo to Exposure in the mask panel and drag the slider to +0.30 EV.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed two calibration pairs at 180 pt/s from the first input through the last release. Both displays read +0.30 EV. The stored values differed by about 0.002 EV.</p>
+  </div>
+</td></tr>
+<tr class="" id="Q5b"><td data-label=""><span class="id">Q5b</span><b>Mask exposure +0.30 EV</b><small>Slider hidden · 0.9.462</small></td><td data-label="ForthTap, s">0.888<small>0.879–0.896</small></td><td data-label="Lightroom, s">3.016<small>3.016–3.016</small></td><td data-label="Delta, s">2.128</td><td data-label="Delta, %"><strong>70.57%</strong></td><td data-label="Pairs">2</td><td class="case-action"><button hidden class="case-toggle" id="how-Q5b" type="button" aria-expanded="false" aria-controls="notes-Q5b" aria-label="Details for Q5b · Mask exposure +0.30 EV">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q5b">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.30 EV on the selected brush mask only. The mask’s Exposure slider was out of view.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold W, move the pointer 60 points to the right over the photo, then release W. Quick Edit adjusts the selected mask.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move into the mask panel and scroll to reveal Exposure. Drag the slider to +0.30 EV.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed two pilot pairs at 260 pt/s from the first input through the last release. Both displays read +0.30 EV. The stored values differed by about 0.002 EV.</p>
+  </div>
+</td></tr>
+<tr class="" id="Q6b"><td data-label=""><span class="id">Q6b</span><b>Brush size 20 to 35</b><small>Slider hidden · 260 pt/s · 0.9.462</small></td><td data-label="ForthTap, s">0.799<small>0.787–0.812</small></td><td data-label="Lightroom, s">2.854<small>2.847–2.888</small></td><td data-label="Delta, s">2.055</td><td data-label="Delta, %"><strong>72.01%</strong></td><td data-label="Pairs">10</td><td class="case-action"><button hidden class="case-toggle" id="how-Q6b" type="button" aria-expanded="false" aria-controls="notes-Q6b" aria-label="Details for Q6b · Brush size 20 to 35">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-Q6b">
+  <div class="case-body">
+    <p>Increase brush Size from 20 to 35 on an existing mask. The panel was scrolled far enough to hide Size.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Z, move the pointer 39 points to the right over the photo, then release Z.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move into the mask panel, scroll until Size comes into view, then drag the slider to 35.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through the last release at 260 pt/s on build 0.9.462. The later short scroll test used 180 pt/s and appears separately as Q6b-S.</p>
+  </div>
+</td></tr>
+</tbody></table></div><h3>Crop and rotation</h3><p>The December 18 test began at 0° on Bulk-001. Each pair required the same selected photo, initial angle and crop state. We timed the sequence from the first key press to the final key release, targeting −5° within ±0.2°. This test checked rotation only. Crop boundaries were not verified.</p><p>Across two pairs, Quick Edit reached −5.12° and −4.80°. Dragging Lightroom’s crop corner reached −5.04° and −4.92°. An additional Lightroom Angle slider test reached −5.16° in 3.094 s. We used the faster native route, dragging the corner, and counted each rotation once. A 0.2° difference equals 2.5 pt of Quick Edit mouse travel, about 0.014 s per rotation.</p><h3>Color, masks and brush size</h3><p>Temperature +20, Tint +3 and brush size 20 to 35 required exact values. For mask exposure both routes displayed +0.30 EV. The underlying values were +0.300 and +0.297872 EV, within half a display increment (±0.005 EV).</p><p>Q5a uses two calibration pairs. Q5b uses two earlier pilot pairs and Q6b uses earlier formal measurements. Both earlier conditions used ForthTap 0.9.462 at 260 pt/s. We applied the same ±2% speed tolerance as for 0.9.468 at 180 pt/s. Each row uses a single series.</p></section><section id="copy"><h2>Copying and synchronization</h2><p>For each copy task, the December 18 archive preserves three pairs. S and A compare toolbar controls with Sync, SH compares Selective Copy with Sync, and P1 measures travel to Previous. Timing runs between the first and last recorded input events. P1 ends at mouse-down.</p><p>Auto Sync used build 0.9.461 with the pointer set to 260 pt/s. We checked for +0.80 EV on each of 15 photos, an unchanged set of protected settings and the expected final switch position. We used all pairs passing on both sides out of five per condition.</p><div class="wrap"><table aria-label="Copying and sync"><thead><tr><th scope="col">Condition</th><th scope="col">ForthTap, s</th><th scope="col">Lightroom, s</th><th scope="col">Delta, s</th><th scope="col">Delta, %</th><th scope="col">Pairs</th><th scope="col" class="case-action">Method</th></tr></thead><tbody><tr class="" id="S1"><td data-label=""><span class="id">S1</span><b>Exposure and temperature</b><small>Both settings selected in Sync</small></td><td data-label="ForthTap, s">0.367<small>0.365–0.367</small></td><td data-label="Lightroom, s">1.323<small>1.171–1.361</small></td><td data-label="Delta, s">0.956</td><td data-label="Delta, %"><strong>72.26%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-S1" type="button" aria-expanded="false" aria-controls="notes-S1" aria-label="Details for S1 · Exposure and temperature">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-S1">
+  <div class="case-body">
+    <p>Copy just the Exposure and Temperature edits from one photo to the other 14 selected photos. The Sync window already had the right boxes checked.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Click the counter marked “2” on the ForthTap toolbar. One click applies both edits to the other 14 photos.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync and click Synchronize. Exposure and White Balance were already checked. Temperature is part of White Balance.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last click. This test used the Sync window. We did not time Option-clicking Sync to reuse the previous selection.</p>
+  </div>
+</td></tr>
+<tr class="" id="S2"><td data-label=""><span class="id">S2</span><b>Exposure and temperature</b><small>Nothing selected in Sync</small></td><td data-label="ForthTap, s">0.368<small>0.367–0.368</small></td><td data-label="Lightroom, s">3.158<small>2.999–3.171</small></td><td data-label="Delta, s">2.790</td><td data-label="Delta, %"><strong>88.35%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-S2" type="button" aria-expanded="false" aria-controls="notes-S2" aria-label="Details for S2 · Exposure and temperature">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-S2">
+  <div class="case-body">
+    <p>Copy just the Exposure and Temperature edits from one photo to the other 14 selected photos. All boxes in the Sync window started unchecked.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Click the counter marked “2” on the ForthTap toolbar. One click applies both edits to the other 14 photos.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync, check Exposure and White Balance, then click Synchronize. Lightroom groups Temperature under White Balance. That takes four clicks.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last click. Preparing the selection and checking the other photos happened outside the timer.</p>
+  </div>
+</td></tr>
+<tr class="" id="S3"><td data-label=""><span class="id">S3</span><b>Exposure and temperature</b><small>Change a partial selection in Sync</small></td><td data-label="ForthTap, s">0.368<small>0.367–0.368</small></td><td data-label="Lightroom, s">3.147<small>3.147–3.156</small></td><td data-label="Delta, s">2.779</td><td data-label="Delta, %"><strong>88.31%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-S3" type="button" aria-expanded="false" aria-controls="notes-S3" aria-label="Details for S3 · Exposure and temperature">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-S3">
+  <div class="case-body">
+    <p>Copy just the Exposure and Temperature edits from one photo to the other 14 selected photos. The previous Sync selection included an unwanted setting and missed one we needed.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Click the counter marked “2” on the ForthTap toolbar. One click applies both edits to the other 14 photos.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync, uncheck one box and check another so only Exposure and White Balance remain selected. Click Synchronize to finish.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last click. Preparing the selection and checking the other photos happened outside the timer.</p>
+  </div>
+</td></tr>
+<tr class="" id="S4"><td data-label=""><span class="id">S4</span><b>Exposure and temperature</b><small>Almost everything selected in Sync</small></td><td data-label="ForthTap, s">0.368<small>0.367–0.369</small></td><td data-label="Lightroom, s">3.466<small>3.457–3.475</small></td><td data-label="Delta, s">3.098</td><td data-label="Delta, %"><strong>89.38%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-S4" type="button" aria-expanded="false" aria-controls="notes-S4" aria-label="Details for S4 · Exposure and temperature">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-S4">
+  <div class="case-body">
+    <p>Copy just the Exposure and Temperature edits from one photo to the other 14 selected photos. Almost every box in the Sync window was checked.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Click the counter marked “2” on the ForthTap toolbar. One click applies both edits to the other 14 photos.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync and click Check None. Select Exposure and White Balance, which includes Temperature. Click Synchronize. That takes five clicks.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last click. We checked the settings on all 14 photos afterward.</p>
+  </div>
+</td></tr>
+<tr class="" id="A1"><td data-label=""><span class="id">A1</span><b>All settings</b><small>All settings selected in Sync</small></td><td data-label="ForthTap, s">0.335<small>0.334–0.336</small></td><td data-label="Lightroom, s">1.342<small>1.161–1.357</small></td><td data-label="Delta, s">1.007</td><td data-label="Delta, %"><strong>75.04%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-A1" type="button" aria-expanded="false" aria-controls="notes-A1" aria-label="Details for A1 · All settings">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-A1">
+  <div class="case-body">
+    <p>Copy all Develop settings from one photo to the other 14 selected photos. Every box in the Sync window was already checked.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>With exclusions turned off, click the ALL button once on the ForthTap toolbar.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync and click Synchronize. The existing selection already covers all settings.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> The table stops at the last click. Including the wait to verify the changes, Lightroom finished sooner at 1.884 s, compared with 2.435 s for ForthTap.</p>
+  </div>
+</td></tr>
+<tr class="" id="A2"><td data-label=""><span class="id">A2</span><b>All settings</b><small>Click Check All in Sync</small></td><td data-label="ForthTap, s">0.336<small>0.335–0.337</small></td><td data-label="Lightroom, s">2.646<small>2.643–2.649</small></td><td data-label="Delta, s">2.310</td><td data-label="Delta, %"><strong>87.30%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-A2" type="button" aria-expanded="false" aria-controls="notes-A2" aria-label="Details for A2 · All settings">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-A2">
+  <div class="case-body">
+    <p>Copy all Develop settings from one photo to the other 14 selected photos. Some boxes in the Sync window started unchecked.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>With exclusions turned off, click the ALL button once on the ForthTap toolbar.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync and click Check All to include every setting. Click Synchronize to apply them to the selection.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last click. Preparing the selection and checking the other photos happened outside the timer.</p>
+  </div>
+</td></tr>
+<tr class="" id="P1"><td data-label=""><span class="id">P1</span><b>Time to reach the button</b><small>Same starting point, one click</small></td><td data-label="ForthTap, s">0.368<small>0.367–0.368</small></td><td data-label="Lightroom, s">0.465<small>0.465–0.465</small></td><td data-label="Delta, s">0.097</td><td data-label="Delta, %"><strong>20.86%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-P1" type="button" aria-expanded="false" aria-controls="notes-P1" aria-label="Details for P1 · Time to reach the button">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-P1">
+  <div class="case-body">
+    <p>Copy the previous photo’s edits to the current photo. Only Exposure differed, by +0.70 EV. Both runs started at the same pointer position.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Move to the edit counter on the ForthTap toolbar and click it once with exclusions turned off.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Move to Previous in Lightroom Classic and click it once.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> The timer stopped at mouse-down. The ForthTap button was closer. Including the wait to verify the edit, Lightroom finished sooner at 0.991 s, compared with 1.285 s for ForthTap.</p>
+  </div>
+</td></tr>
+<tr class="" id="SH2a"><td data-label=""><span class="id">SH2a</span><b>The entire Basic panel</b><small>Settings selected in Sync</small></td><td data-label="ForthTap, s">0.613<small>0.611–0.613</small></td><td data-label="Lightroom, s">1.373<small>1.360–1.374</small></td><td data-label="Delta, s">0.760</td><td data-label="Delta, %"><strong>55.35%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-SH2a" type="button" aria-expanded="false" aria-controls="notes-SH2a" aria-label="Details for SH2a · The entire Basic panel">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-SH2a">
+  <div class="case-body">
+    <p>Copy the entire Basic panel from one photo to the other 14 selected photos. The Sync window already had the right boxes checked.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Shift and click the Basic heading in Develop to copy the settings in that section.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync and click Synchronize. The saved selection already matches the Basic panel.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last recorded input. We set up the selection before timing and checked the results afterward.</p>
+  </div>
+</td></tr>
+<tr class="" id="SH2b"><td data-label=""><span class="id">SH2b</span><b>The entire Basic panel</b><small>Change the selection in Sync</small></td><td data-label="ForthTap, s">0.613<small>0.612–0.614</small></td><td data-label="Lightroom, s">3.485<small>3.481–3.487</small></td><td data-label="Delta, s">2.872</td><td data-label="Delta, %"><strong>82.41%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-SH2b" type="button" aria-expanded="false" aria-controls="notes-SH2b" aria-label="Details for SH2b · The entire Basic panel">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-SH2b">
+  <div class="case-body">
+    <p>Copy the entire Basic panel from one photo to the other 14 selected photos. The previous Sync selection needed changing.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Shift and click the Basic heading in Develop to copy the settings in that section.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync, use two clicks to select just the Basic panel settings, then click Synchronize. That takes four clicks in total.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last recorded input. We checked the settings on the other photos afterward.</p>
+  </div>
+</td></tr>
+<tr class="" id="SH3a"><td data-label=""><span class="id">SH3a</span><b>Six Tone settings</b><small>Settings selected in Sync</small></td><td data-label="ForthTap, s">0.438<small>0.437–0.439</small></td><td data-label="Lightroom, s">1.352<small>1.174–1.366</small></td><td data-label="Delta, s">0.914</td><td data-label="Delta, %"><strong>67.60%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-SH3a" type="button" aria-expanded="false" aria-controls="notes-SH3a" aria-label="Details for SH3a · Six Tone settings">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-SH3a">
+  <div class="case-body">
+    <p>Copy Exposure, Contrast, Highlights, Shadows, Whites and Blacks to the other 14 selected photos. Leave white balance alone. The Sync window already had the right boxes checked.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Shift and click the Tone heading in Develop to copy the settings in that section.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync and click Synchronize. The saved selection already matches the six Tone controls.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last recorded input. We set up the selection before timing and checked the results afterward.</p>
+  </div>
+</td></tr>
+<tr class="" id="SH3b"><td data-label=""><span class="id">SH3b</span><b>Six Tone settings</b><small>Change the selection in Sync</small></td><td data-label="ForthTap, s">0.439<small>0.436–0.501</small></td><td data-label="Lightroom, s">4.464<small>4.293–4.489</small></td><td data-label="Delta, s">4.025</td><td data-label="Delta, %"><strong>90.17%</strong></td><td data-label="Pairs">3</td><td class="case-action"><button hidden class="case-toggle" id="how-SH3b" type="button" aria-expanded="false" aria-controls="notes-SH3b" aria-label="Details for SH3b · Six Tone settings">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-SH3b">
+  <div class="case-body">
+    <p>Copy Exposure, Contrast, Highlights, Shadows, Whites and Blacks to the other 14 selected photos. Leave white balance alone. The previous Sync selection needed changing.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Shift and click the Tone heading in Develop to copy the settings in that section.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Open Sync, clear the existing selection, check the six Tone settings and click Synchronize. That takes nine clicks in total.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through the last recorded input, including Shift release when logged. In the third pair we could check only the settings recorded on both sides.</p>
+  </div>
+</td></tr>
+<tr class="" id="AS1a"><td data-label=""><span class="id">AS1a</span><b>Auto Sync already on</b><small>Exposure slider visible</small></td><td data-label="ForthTap, s">2.501<small>2.499–2.503</small></td><td data-label="Lightroom, s">2.502<small>2.499–2.504</small></td><td data-label="Delta, s">0.001</td><td data-label="Delta, %"><strong>0.04%</strong></td><td data-label="Pairs">5</td><td class="case-action"><button hidden class="case-toggle" id="how-AS1a" type="button" aria-expanded="false" aria-controls="notes-AS1a" aria-label="Details for AS1a · Auto Sync already on">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-AS1a">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.80 EV on all 15 selected photos. Auto Sync was already on. The Exposure slider was visible.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Drag the Exposure slider to +0.80 EV. Leave Auto Sync on. No ForthTap shortcut was used.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Drag the Exposure slider to +0.80 EV. Leave Auto Sync on. This control run repeats the same steps without ForthTap.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through mouse release at 260 pt/s. The two medians differed by just 0.001 s.</p>
+  </div>
+</td></tr>
+<tr class="loss" id="AS1b"><td data-label=""><span class="id">AS1b</span><b>Auto Sync already on</b><small>Exposure slider hidden</small></td><td data-label="ForthTap, s">4.388<small>4.332–4.438</small></td><td data-label="Lightroom, s">4.337<small>4.320–4.342</small></td><td data-label="Delta, s">−0.051</td><td data-label="Delta, %"><strong>−1.18%</strong></td><td data-label="Pairs">5</td><td class="case-action"><button hidden class="case-toggle" id="how-AS1b" type="button" aria-expanded="false" aria-controls="notes-AS1b" aria-label="Details for AS1b · Auto Sync already on">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-AS1b">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.80 EV on all 15 selected photos. Auto Sync was already on. The Basic panel started closed.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Expand Basic and drag the Exposure slider to +0.80 EV. Leave Auto Sync on. No ForthTap shortcut was used.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Expand Basic and drag the Exposure slider to +0.80 EV. Leave Auto Sync on. This control run repeats the same steps without ForthTap.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first pointer movement through mouse release at 260 pt/s. Lightroom took 0.051 s less in this control.</p>
+  </div>
+</td></tr>
+<tr class="" id="AS2a"><td data-label=""><span class="id">AS2a</span><b>Leave Auto Sync on</b><small>Exposure slider visible</small></td><td data-label="ForthTap, s">2.673<small>2.664–2.702</small></td><td data-label="Lightroom, s">2.806<small>2.801–2.821</small></td><td data-label="Delta, s">0.133</td><td data-label="Delta, %"><strong>4.76%</strong></td><td data-label="Pairs">4</td><td class="case-action"><button hidden class="case-toggle" id="how-AS2a" type="button" aria-expanded="false" aria-controls="notes-AS2a" aria-label="Details for AS2a · Leave Auto Sync on">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-AS2a">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.80 EV on all 15 selected photos. Auto Sync started off. The Exposure slider was visible.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Double-tap Command to turn on Auto Sync, then drag the Exposure slider to +0.80 EV.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Click the switch beside Sync to turn on Auto Sync, then drag the Exposure slider to +0.80 EV.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through mouse release. We then checked all 15 photos and confirmed Auto Sync stayed on. One pair missed the target and was excluded.</p>
+  </div>
+</td></tr>
+<tr class="" id="AS2b"><td data-label=""><span class="id">AS2b</span><b>Leave Auto Sync on</b><small>Exposure slider hidden</small></td><td data-label="ForthTap, s">4.557<small>4.538–4.584</small></td><td data-label="Lightroom, s">4.965<small>4.957–4.983</small></td><td data-label="Delta, s">0.408</td><td data-label="Delta, %"><strong>8.22%</strong></td><td data-label="Pairs">5</td><td class="case-action"><button hidden class="case-toggle" id="how-AS2b" type="button" aria-expanded="false" aria-controls="notes-AS2b" aria-label="Details for AS2b · Leave Auto Sync on">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-AS2b">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.80 EV on all 15 selected photos. Auto Sync started off. The Basic panel started closed.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Double-tap Command to turn on Auto Sync, then expand Basic and drag the Exposure slider to +0.80 EV.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Click the switch beside Sync to turn on Auto Sync, then expand Basic and drag the Exposure slider to +0.80 EV.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through mouse release. We then checked all 15 photos and confirmed Auto Sync stayed on.</p>
+  </div>
+</td></tr>
+<tr class="" id="AS2ta"><td data-label=""><span class="id">AS2ta</span><b>Switch on for one edit</b><small>Exposure slider visible</small></td><td data-label="ForthTap, s">3.178<small>3.153–3.271</small></td><td data-label="Lightroom, s">4.168<small>4.146–4.263</small></td><td data-label="Delta, s">0.990</td><td data-label="Delta, %"><strong>23.75%</strong></td><td data-label="Pairs">5</td><td class="case-action"><button hidden class="case-toggle" id="how-AS2ta" type="button" aria-expanded="false" aria-controls="notes-AS2ta" aria-label="Details for AS2ta · Switch on for one edit">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-AS2ta">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.80 EV on all 15 selected photos. Auto Sync was off before the edit and had to be off again afterward. The Exposure slider was visible.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Command to turn on Auto Sync temporarily. While holding it, drag the Exposure slider to +0.80 EV. Release Command once the edit has applied.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Click Auto Sync on, drag the Exposure slider to +0.80 EV, then click Auto Sync off once the edit has applied.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through switching Auto Sync off, including the wait for the group edit. We checked each photo and the final switch position afterward.</p>
+  </div>
+</td></tr>
+<tr class="" id="AS2tb"><td data-label=""><span class="id">AS2tb</span><b>Switch on for one edit</b><small>Exposure slider hidden</small></td><td data-label="ForthTap, s">5.088<small>5.011–5.160</small></td><td data-label="Lightroom, s">6.376<small>6.320–6.533</small></td><td data-label="Delta, s">1.288</td><td data-label="Delta, %"><strong>20.20%</strong></td><td data-label="Pairs">5</td><td class="case-action"><button hidden class="case-toggle" id="how-AS2tb" type="button" aria-expanded="false" aria-controls="notes-AS2tb" aria-label="Details for AS2tb · Switch on for one edit">Details<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4.5L12.5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>
+<tr class="case-notes"><td colspan="7" id="notes-AS2tb">
+  <div class="case-body">
+    <p>Raise Exposure from 0 to +0.80 EV on all 15 selected photos. Auto Sync was off before the edit and had to be off again afterward. The Basic panel started closed.</p>
+    <dl>
+      <div><dt>With ForthTap</dt><dd>Hold Command to turn on Auto Sync temporarily. While holding it, expand Basic and drag the Exposure slider to +0.80 EV. Release Command once the edit has applied.</dd></div>
+      <div><dt>Lightroom Classic alone</dt><dd>Click Auto Sync on, expand Basic and drag the Exposure slider to +0.80 EV, then click Auto Sync off once the edit has applied.</dd></div>
+    </dl>
+    <p class="case-timing"><b>Timing</b> We timed the first input through switching Auto Sync off, including the wait for the group edit. We checked each photo and the final switch position afterward.</p>
+  </div>
+</td></tr>
+</tbody></table></div><p>Copy checks used the archived recipients and settings. The third SH3b pair had different field sets, so we compared common fields. The final recorded input could include releasing Shift. Exact builds for archived copying and rotation tests are unknown.</p><p>Timing through verification includes the wait after input. In A1 it took 2.435 s with ForthTap and 1.884 s in Lightroom. P1 took 1.285 s and 0.991 s respectively. A negative table value favors Lightroom.</p></section><section id="recheck"><h2>How to check the figures</h2><p>In the paired CSV, filter by task ID and status “Included”. Take the median of each time column separately. The archive includes redacted records, a calculation script and synthetic JPEGs.</p><p class="versions"><b>Tested on</b> macOS 27.0.1, Lightroom Classic 16.0 and ForthTap 0.9.468 (plug-in 0.9.468.1). Some tests used 0.9.461 or 0.9.462, as their tables note. The public release is 0.9.472; we have not timed it again.</p><div class="files"><a href="pairs-2026-12-20-en.csv" download>Primary pairs (CSV)</a><a href="MATRIX.csv" download>Quick Edit plan (CSV)</a><a href="additional-quick-edit-en.csv" download>Additional pairs (CSV)</a><a href="followup-2026-12-22-pairs.csv" download>Follow-up pairs (CSV)</a><a href="copy-and-sync-2026-12-18-en.csv" download>Copy and Auto Sync (CSV)</a><a href="rotation.json" download>Rotation (JSON)</a><a href="forthtap-data-2026-12-20.zip" download>Verification files (ZIP)</a></div><p class="key">Repeating the measurement requires matching software versions, catalog state, panel layout and input runner. The archive excludes the applications and prepared catalog. A newer version gives a separate result.</p></section><section id="source"><h2>Source code and checks</h2><p>The scripts that moved the cursor and timed every input are in the verification pack, with the observer plug-in, routes, synthetic photos, the agent prompt and two checks. The first recomputes every number on these pages from the raw logs. The second replays all 28 routes without sending any input. Below is their real output from 23 December 2026.</p><div class="term" role="img" aria-label="Terminal output of the two checks"><div class="term-bar"><i></i><i></i><i></i><span>ForthTap-QE19-verification-pack — Terminal</span></div><pre><b>$ python3 checks/check_numbers.py</b>
+ID      ForthTap s  Lightroom s   LR-FT s   less %  pairs
+Q1a         1.0001       2.7797    1.7796    64.02      9
+Q1b         0.9954       5.4609    4.4656    81.77     10
+S4          0.3680       3.4660    3.0980    89.38      3
+SH3b        0.4390       4.4640    4.0250    90.17      3
+<em>PASS: 58 table rows on 2 pages and 5 text figures agree with the raw logs. 0 problems.</em>
+
+<b>$ python3 checks/dry_run.py</b>
+   tool       route     moves clicks  path pt pace pt/s
+   input180   Q1a-FT        1      0     60.0     180.0
+   input180   Q1a-LR        2      1    457.0     180.0
+<em>PASS: 28 routes simulated, every log marked synthetic=true. No input was posted.</em></pre></div><p class="src-links"><a href="https://github.com/Solarli0n/forthtap-qe19-verification">Source code on GitHub ↗</a><a href="forthtap-qe19-verification-pack.zip" download>Verification pack with source code (ZIP)</a></p><p class="key">Code is under the MIT License. Data, routes and synthetic photos are under CC BY 4.0.</p></section><details class="ai-guide" id="verify-with-ai"><summary>How to verify the primary Quick Edit test with AI</summary>
  <p>Give your agent this prompt and the CSV from the table. Checking individual trials requires the evidence kit. A fresh measurement requires an agent with access to a Mac, a test catalog and a compatible timing tool.</p>
  <div class="prompt-tools"><button hidden type="button" id="copy-prompt">Copy prompt</button>
  <a href="verify-with-ai-en.txt" download="verify-with-ai-en.txt">Download TXT</a>
@@ -93,4 +517,31 @@ Give a short table with task ID, source, pair IDs, FT and LR medians, difference
      }
    };
  })();
- </script><footer><a href="index.html">← Back to results</a></footer></main></body></html>
+ </script><section class="m-cta"><h2>See it on your own photos</h2><p>Every feature free for 14 days, no card needed. 14-day money-back guarantee.</p><a class="btn" href="https://updates.forthtap.com/download" data-download>Try free for 14 days</a></section><footer class="m-foot"><div><a href="./">← Back to results</a> · <a href="/">Home</a></div><small>Independent software, not affiliated with Adobe. Adobe and Lightroom are either registered trademarks or trademarks of Adobe in the United States and/or other countries.</small></footer></main>
+<script>
+(() => {
+  const buttons = document.querySelectorAll('.case-toggle');
+  function show(button, open) {
+    const cell = document.getElementById(button.getAttribute('aria-controls'));
+    cell.parentElement.hidden = !open;
+    button.setAttribute('aria-expanded', String(open));
+  }
+  for (const button of buttons) {
+    show(button, false);
+    button.hidden = false;
+    button.addEventListener('click', () => show(button, button.getAttribute('aria-expanded') !== 'true'));
+    button.addEventListener('keydown', event => {
+      if (event.key === 'Escape') show(button, false);
+    });
+  }
+  function openLinkedCase() {
+    const button = document.getElementById(location.hash.slice(1));
+    if (!button?.classList.contains('case-toggle')) return;
+    show(button, true);
+    button.closest('tr').scrollIntoView();
+  }
+  openLinkedCase();
+  window.addEventListener('hashchange', openLinkedCase);
+})();
+</script>
+</body></html>

@@ -1,5 +1,5 @@
 1. Files against the published manifest (data/CONTENTS.sha256)
-  140 files match.
+  142 files match.
 2. The scripts published with the data
   data/study.py: 183 records, 11 conditions, 37 included pairs, 4 results. Both CSVs agree with the original protocol.
   data/extra.py: Supplementary results: {'Q2a': [1, 3, 4, 6, 7], 'Q2b': [3, 4, 5, 6], 'Q3a': [3, 4, 5, 6], 'Q5a': [1, 3], 'Q5b': [2, 3], 'Q6b': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
@@ -8,14 +8,15 @@
   data/recompute_ledger.py: output equals data/RECOMPUTED.csv byte for byte
 3. Medians recomputed here from the raw logs, compared with the site pages
   Primary test: 4 of 11 conditions meet the threshold (Q1a, Q1b, Q3b, Q6a), 37 pairs.
-  method.html: 28 of 28 table rows match (time, range, difference, percent, pairs)
-  index.html: 26 of 26 table rows match (time, difference, percent)
+  Follow-up of 22 December: Q1a-360 8 pairs, Q6b-S 10 pairs.
+  method.html: 30 of 30 table rows match (time, range, difference, percent, pairs)
+  index.html: 28 of 28 table rows match (time, difference, percent)
 4. Numbers in the page text
   OK  Q1a: Quick Edit pointer travel: "moved 60 points with Quick Edit"
   OK  Q1a: Lightroom pointer travel: "about 457 points with the Exposure slider"
   OK  Q1a: median travel to the slider: "took a median of 2.51 s"
   OK  A1: Lightroom verified sooner: "Lightroom reached the verified result 0.551 s sooner"
-  OK  P1: Lightroom finished sooner through verification: "Lightroom finished 0.294 s sooner"
+  OK  P1: Lightroom verified sooner: "Lightroom reached the verified result 0.294 s sooner"
 
 ID      ForthTap s  Lightroom s   LR-FT s   less %  pairs
 Q1a         1.0001       2.7797    1.7796    64.02      9
@@ -47,4 +48,4 @@ AS1b        4.3880       4.3370   -0.0510    -1.18      5
 AS2tb       5.0880       6.3760    1.2880    20.20      5
 AS2b        4.5570       4.9650    0.4080     8.22      5
 
-PASS: 54 table rows on 2 pages and 5 text figures agree with the raw logs. 0 problems.
+PASS: 58 table rows on 2 pages and 5 text figures agree with the raw logs. 0 problems.
