@@ -24,18 +24,18 @@ Study dates: 18–20 December 2026. All primary measurements ran on one Mac.
 
 ## Public release
 
-ForthTap 0.9.472, released on 23 December 2026, has every feature we tested. We have not repeated the timings on it. Compared with 0.9.468, five plug-in code files changed. They fix how Quick Edit applies its last value when Lightroom is busy, how Previous and the ALL button are recorded in Lightroom's history, radial masks pasted onto photos with another orientation, the refusal of a recorded white balance copy from a raw photo to a rendered one, and when the selection is read. The app also gained a customizable toolbar, hints and new setup text.
+ForthTap 0.9.473, released on 23 December 2026, has every feature we tested. We have not repeated the timings on it. Compared with 0.9.468, five plug-in code files changed. They fix how Quick Edit applies its last value when Lightroom is busy, how Previous and the ALL button are recorded in Lightroom's history, radial masks pasted onto photos with another orientation, the refusal of a recorded white balance copy from a raw photo to a rendered one, and when the selection is read. The app also gained a customizable widget, hints and new setup text. 0.9.473 differs from 0.9.472, released earlier the same day, only in the widget's default buttons; its plug-in differs only in the version number.
 
 | Item | Value |
 |---|---|
-| Download | `https://updates.forthtap.com/releases/ForthTap-0.9.472-stable-universal.zip` |
-| Zip SHA-256 | `5396b8c591f639f526b99b743b4c62eb71c1602da4c97e23415a606c0fcacbc4` |
-| Disk image | `https://updates.forthtap.com/releases/ForthTap-0.9.472.dmg`, SHA-256 `d14d7d64ca15e0a63b1682b0cb36881818e26939ea7860b50037ac07ab373425` |
-| App executable SHA-256 | `6bf3ad61d62c9a954249e414425633bcd142c84d138679735295a145f91e87c8` |
-| Plug-in | 0.9.472.1, file tree SHA-256 `b78c0175a7fe3754047ba863d7b1c182d50fa399371485ba55cd9d19f9616a29` (same method as `data/BUILD.json`) |
+| Download | `https://updates.forthtap.com/releases/ForthTap-0.9.473-stable-universal.zip` |
+| Zip SHA-256 | `82c4abc28f5de1fdb5e3b528bd24a1d168144292061eaf10037d891cede698a9` |
+| Disk image | `https://updates.forthtap.com/releases/ForthTap-0.9.473.dmg`, SHA-256 `8433d5115d5e495639a9b88b8d9636f2c5bc3105abaf7875b0fc83eaccf7dc07` |
+| App executable SHA-256 | `35e006b5edae6eb88cca97cda76eb0cabce9fb768be26859c18de07af59f9e6b` |
+| Plug-in | 0.9.473.1, file tree SHA-256 `21d0dbbf8c45ef90afccc1ac8a3ee78f8cf8544c7f23c0b9c30b198af8dbacf0` (same method as `data/BUILD.json`) |
 | Signature | Developer ID, notarized by Apple |
 
-To check a download: `shasum -a 256 ForthTap-0.9.472-stable-universal.zip`, then unzip it and run `shasum -a 256 ForthTap.app/Contents/MacOS/ForthTap`.
+To check a download: `shasum -a 256 ForthTap-0.9.473-stable-universal.zip`, then unzip it and run `shasum -a 256 ForthTap.app/Contents/MacOS/ForthTap`.
 
 ## Other series shown on the site
 
@@ -64,7 +64,8 @@ We keep the exact app bundles used in the study, unchanged:
 | ForthTap-0.9.468.zip (app with plug-in) | `d0b8d6bd2a9eb9dda55ea6d8b91bb8fe8e245d9596863840509a0d46d1a644a5` |
 | ForthTap-0.9.462.zip | `82020d1121282165eb340c0086da3d3ff002bafbeaf3a15d7d2ff4dd7ca50399` |
 | ForthTap-0.9.461.zip | `682e090db117a8b5ac901a59a7970cbe4d94ca5a71fa59c78e6257e4f47deb13` |
-| ForthTap-0.9.472-stable-universal.zip (public release, see above) | `5396b8c591f639f526b99b743b4c62eb71c1602da4c97e23415a606c0fcacbc4` |
+| ForthTap-0.9.472-stable-universal.zip (first public release of 23 December, plug-in tree `b78c0175…6a29`) | `5396b8c591f639f526b99b743b4c62eb71c1602da4c97e23415a606c0fcacbc4` |
+| ForthTap-0.9.473-stable-universal.zip (public release, see above) | `82c4abc28f5de1fdb5e3b528bd24a1d168144292061eaf10037d891cede698a9` |
 
 The builds are not part of this pack. The public release can be downloaded from the link above. Reviewers who want to inspect or run the tested build 0.9.468 can ask us for it. After unpacking, compare the app's executable hash with the one in the table above. Lightroom Classic and macOS are not ours to distribute; their versions are listed so you can compare your own setup.
 

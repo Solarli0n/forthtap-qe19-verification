@@ -1,7 +1,7 @@
 f4aa4d4713e4f432af51e8c9edfd2a09a12493bfd64b214d31107579198fd941  ./LICENSE
 487f359d3a642e1000cb6b47081c3aa0235ccf49ff70ec16324eef85b345c396  ./NOTICE.md
-adbbc9bd91c13860790628a167c4aa8cf189d855796e3a093cb81b05eb974536  ./README.md
-c264e3bf0068e2c4d6ca53be1482fed39da72d54adddf11d379072414b9ef773  ./VERSIONS.md
+926264a67f9dd364eb2e5ccdebe797a678141a229074859b3e952f904825a8ae  ./README.md
+b95f16adccd9886e3e1649641a038d7127d11d9a4a096157c4afb82dc80af7c8  ./VERSIONS.md
 6e5b08344c936a91c1fd01cb7702a66b7a7e66077ea4535804bf3128964cff5b  ./checks/check_numbers.py
 dd5164ae1e34bcc4609c5533a77fbfa6e76e98eaebfca60e8b2e6f78476fb437  ./checks/dry_run.py
 d4e65cd5bf40081e66fa54daa7b74e9d2c34bfad5207c4ccfd3f915becfdc012  ./checks/expected-check-output.txt
@@ -183,7 +183,7 @@ cc1c64a11e756269bb9cc752d724ce8527c5101f28800a58acf853943dfcf72a  ./routes/mask3
 cc1c64a11e756269bb9cc752d724ce8527c5101f28800a58acf853943dfcf72a  ./routes/mask393/Q5b-FT.json
 492f566534e3a63cd7c78fa2bf4f8ab15b83ce39bd48cccf7d593e2118f0dee7  ./routes/mask393/Q5b-LR.json
 917e4eec582eb6a3c8310bdcd1d890a45132c9a9e32c459a8cb9daab474c95e1  ./site-snapshot/index.html
-428c9b9044703b46895891385c521f5411b1b25fe3ee8d54e9c6114a4bb7f77d  ./site-snapshot/method.html
+4969d0d062a081d7bf62ddebfff251b9418d5795928dae14d1dd46e8f26b0552  ./site-snapshot/method.html
 fb326541aa74abfc094396e397e2da8b4e1afde2eb7ca71261fdaacdae3d6162  ./tools/PROVENANCE.csv
 c1b775cd118d9879f64cab829594bb5535cb5294d80185c4636a4c66bd95663b  ./tools/codex/hidden180/Sources/Bridge.swift
 fe30ca95458ed2088cb0a84bee922afe308f5da4ec68c38ea095b7bec4e52332  ./tools/codex/hidden180/Sources/MouseDelivery.swift

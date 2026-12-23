@@ -84,7 +84,7 @@ What is not included, and what a new run must supply itself:
 
 ## 3. Versions
 
-`VERSIONS.md` lists the exact builds: ForthTap 0.9.468 test build with plug-in 0.9.468.1 and commit `9a48d6b`, Lightroom Classic 16.0, macOS 27.0.1, the Mac model and the 1280 × 800 point workspace. It also gives the public release ForthTap 0.9.472 of 23 December 2026, with its download link and hashes. We have not repeated the timings on that release.
+`VERSIONS.md` lists the exact builds: ForthTap 0.9.468 test build with plug-in 0.9.468.1 and commit `9a48d6b`, Lightroom Classic 16.0, macOS 27.0.1, the Mac model and the 1280 × 800 point workspace. It also gives the public release ForthTap 0.9.473 of 23 December 2026, with its download link and hashes. We have not repeated the timings on that release.
 
 ## Limits
 
