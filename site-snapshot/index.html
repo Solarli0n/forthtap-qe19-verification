@@ -15,14 +15,14 @@
 <meta property="og:url" content="https://forthtap.com/benchmark/">
 <meta property="og:title" content="Lightroom Classic with and without ForthTap · Speed test">
 <meta property="og:description" content="We timed mouse moves, clicks and keystrokes for 13 editing tasks in Lightroom Classic on a Mac, with and without ForthTap. See every result, the yearly estimate and the data.">
-<meta property="og:image" content="https://forthtap.com/assets/forthtap-social-v10.jpg">
+<meta property="og:image" content="https://forthtap.com/assets/forthtap-social-v11.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ForthTap — The digital editing console for Lightroom Classic">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lightroom Classic with and without ForthTap · Speed test">
 <meta name="twitter:description" content="We timed mouse moves, clicks and keystrokes for 13 editing tasks in Lightroom Classic on a Mac, with and without ForthTap. See every result, the yearly estimate and the data.">
-<meta name="twitter:image" content="https://forthtap.com/assets/forthtap-social-v10.jpg">
+<meta name="twitter:image" content="https://forthtap.com/assets/forthtap-social-v11.jpg">
 <link rel="stylesheet" href="assets/site/lightroom.css">
 <style>
 *{box-sizing:border-box}
@@ -704,6 +704,17 @@ section h2,.hero h1,.hero p{text-wrap:balance}
 .cta .cta-btn.big{margin-top:12px}
 .cta .cta-terms{margin-top:10px}
 .cta .cta-price{margin-top:6px;font-size:15px}
+/* The trial call as the homepage's "Make your next series the test" plate (style.css .trial-block there):
+   same tint, radius, padding, columns and type, so the page keeps one rhythm (Dmitry, 23 Dec 2026). */
+.cta-panel{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:center;background:#e8eef6;border-radius:16px;padding:55px;text-align:left}
+.cta-panel h2{text-align:left;font-size:48px;margin:0 0 20px}
+.cta-panel .sub{text-align:left;margin:18px 0;max-width:540px;font-size:18px;line-height:1.6;font-weight:400;color:#354353}
+.cta-action{text-align:center}
+.cta .cta-action .cta-btn.big{margin:0;min-height:50px;padding:13px 25px;font-size:15px;font-weight:550}
+.cta .cta-action .cta-terms{margin:14px 0;font-size:14px;line-height:1.6;color:#354353}
+.cta .cta-action .cta-price{margin:14px 0 0;font-size:14px;line-height:1.6;font-weight:400;color:#354353}
+@media(max-width:1100px){.cta-panel h2{font-size:clamp(32px,3.6vw,48px)}}
+@media(max-width:760px){.cta-panel{grid-template-columns:1fr;gap:20px;padding:30px 25px}.cta-action{text-align:left}}
 footer{margin-top:64px}
 @media(max-width:840px){
  #savings{padding:27px 24px 16px}
@@ -1103,11 +1114,17 @@ footer#footer{margin-top:100px}
   <p class="annual-note"><b>Real editing takes longer than our script.</b> The script knew where every control was. You also look for the right panel, slider or box, and Lightroom Classic has more of them to find. Those seconds are not in this estimate, so you may save more.</p>
 </section>
 <section class="cta" id="try" aria-labelledby="try-title">
+ <div class="cta-panel">
+  <div class="cta-copy">
   <h2 id="try-title">Try it on your next shoot</h2>
   <p class="sub">Select a series in Lightroom Classic and copy just the edits you made.</p>
+  </div>
+  <div class="cta-action">
   <a class="cta-btn big" href="https://updates.forthtap.com/download" data-download>Try free for 14 days</a>
-  <p class="cta-terms">All features · No card needed · macOS 13+ and Lightroom Classic 13.3+</p>
+  <p class="cta-terms">All features · No card needed<br>macOS 13+ and Lightroom Classic 13.3+</p>
   <p class="cta-price">Launch price until 15 February: €99 once or €59 a year. <a href="https://forthtap.com/#pricing">See pricing</a></p>
+  </div>
+ </div>
 </section>
 <section id="all" aria-labelledby="all-title">
   <h2 id="all-title">All results</h2>
