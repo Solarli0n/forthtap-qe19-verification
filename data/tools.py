@@ -7,25 +7,24 @@ rows=list(map(json.loads,(base/'tool-events.jsonl').open()))
 events={(r['case'],r['slot'],r['side']):r for r in rows}
 assert len(rows)==len(events)==126
 details={
- 'S1':('Экспозиция и температура','Exposure and temperature','Обе настройки уже отмечены в Sync','Both settings selected in Sync'),
- 'S2':('Экспозиция и температура','Exposure and temperature','В Sync ничего не отмечено','Nothing selected in Sync'),
- 'S3':('Экспозиция и температура','Exposure and temperature','Часть отметок в Sync нужно изменить','Change a partial selection in Sync'),
- 'S4':('Экспозиция и температура','Exposure and temperature','В Sync отмечено почти всё','Almost everything selected in Sync'),
- 'A1':('Все настройки','All settings','В Sync уже отмечено всё','All settings selected in Sync'),
- 'A2':('Все настройки','All settings','В Sync нужно нажать Check All','Click Check All in Sync'),
- 'P1':('До нажатия кнопки','Time to reach the button','Одна точка старта, один клик','Same starting point, one click'),
+ 'S1':('Exposure and temperature','Both settings selected in Sync'),
+ 'S2':('Exposure and temperature','Nothing selected in Sync'),
+ 'S3':('Exposure and temperature','Change a partial selection in Sync'),
+ 'S4':('Exposure and temperature','Almost everything selected in Sync'),
+ 'A1':('All settings','All settings selected in Sync'),
+ 'A2':('All settings','Click Check All in Sync'),
+ 'P1':('Time to reach the button','Same starting point, one click'),
 }
-for key,ru,en in [('SH2','Вся панель Basic','The entire Basic panel'),('SH3','Шесть настроек Tone','Six Tone settings')]:
+for key,task in [('SH2','The entire Basic panel'),('SH3','Six Tone settings')]:
  for variant in 'ab':
-  details[key+variant]=(ru,en, 'В Sync уже выбраны нужные настройки' if variant=='a' else 'В Sync нужно изменить выбор',
-                        'Settings selected in Sync' if variant=='a' else 'Change the selection in Sync')
-for key,ru,en in [('AS1','Auto Sync уже включён','Auto Sync already on'),('AS2','Оставить Auto Sync включённым','Leave Auto Sync on'),('AS2t','Включить на время правки','Switch on for one edit')]:
+  details[key+variant]=(task,'Settings selected in Sync' if variant=='a' else 'Change the selection in Sync')
+for key,task in [('AS1','Auto Sync already on'),('AS2','Leave Auto Sync on'),('AS2t','Switch on for one edit')]:
  for variant in 'ab':
-  details[key+variant]=(ru,en,'Ползунок Exposure '+('виден' if variant=='a' else 'скрыт'),'Exposure slider '+('visible' if variant=='a' else 'hidden'))
-def labels(k,ru):
+  details[key+variant]=(task,'Exposure slider '+('visible' if variant=='a' else 'hidden'))
+def labels(k):
  if k in results:
-  return name(k,ru),state(k,ru) if k.endswith('a') else ('Панель Basic свёрнута' if ru else 'Basic panel collapsed')
- return details[k][0::2] if ru else details[k][1::2]
+  return name(k),state(k) if k.endswith('a') else 'Basic panel collapsed'
+ return details[k]
 measured=dict(results)
 ids={k:matches[k] for k in results}
 readback={}
@@ -56,24 +55,20 @@ for row in csv.DictReader((base/'INPUT-COUNTS.csv').open()):
  for j,side in enumerate(('FT','LR')):
   for i in ids[k]:
    assert sum(e['action']=='press' for e in trial(k,i,side)['events'])==press[k][j]
-def export(lang):
- ru=lang=='ru'
- def t(a,b):return a if ru else b
+def export():
  out=io.StringIO(newline='')
- w=csv.writer(out,delimiter=';' if ru else ',')
- def put(items):w.writerow([str(v).replace('.',',') if ru and isinstance(v,float) else v for v in items])
- put(t(['ID','Задача','Старт','Серия','Пара','FT, с','LR, с','Статус','FT до проверки, с','LR до проверки, с','Проверка полей'],
-       ['ID','Task','Start','Series','Pair','FT s','LR s','Status','FT readback s','LR readback s','Outcome check']))
+ w=csv.writer(out)
+ put=w.writerow
+ put(['ID','Task','Start','Series','Pair','FT s','LR s','Status','FT readback s','LR readback s','Outcome check'])
  for k in details:
   for i in sorted({i for c,i,s in events if c==k}):
    a,b=events[k,i,'FT'],events[k,i,'LR']
-   status=t('В расчёте','Included') if i in ids[k] else t('Исключена','Excluded')
-   scope=t('Общие поля','Common fields') if a.get('outcome')=='common-fields' else t('Совпадение','Matched')
-   put([k,*labels(k,ru),series(k) if auto(k) else t('Архив','Archive'),i,a['seconds'],b['seconds'],status,a.get('readback',''),b.get('readback',''),scope if i in ids[k] else t('Цель не достигнута','Missed target')])
- return out.getvalue().encode('utf-8-sig' if ru else 'utf8')
+   status='Included' if i in ids[k] else 'Excluded'
+   scope='Common fields' if a.get('outcome')=='common-fields' else 'Matched'
+   put([k,*labels(k),series(k) if auto(k) else 'Archive',i,a['seconds'],b['seconds'],status,a.get('readback',''),b.get('readback',''),scope if i in ids[k] else 'Missed target'])
+ return out.getvalue().encode('utf8')
 if __name__=='__main__':
- for lang in ('en','ru'):
-  p=base/f'copy-and-sync-2026-12-18-{lang}.csv'
-  if '--write' in sys.argv:p.write_bytes(export(lang))
-  else:assert p.read_bytes()==export(lang)
+ p=base/'copy-and-sync-2026-12-18-en.csv'
+ if '--write' in sys.argv:p.write_bytes(export())
+ else:assert p.read_bytes()==export()
  print('Checked 63 pairs for 17 additional conditions, 62 included.')

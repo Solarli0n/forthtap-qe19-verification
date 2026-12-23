@@ -9,7 +9,7 @@ import run as runner
 import qe
 side=sys.argv[1]
 req=layout.req
-req(side=='FT' and 'одобряю отдельную проверку единиц +0,44' in (night/'codex/REPLY-06.md').read_text(),'missing grant')
+req(side=='FT' and 'separate +0.44 unit check approved' in (night/'codex/REPLY-06.md').read_text(),'missing grant')
 basic=out.parent/'basic-468-180-v1'
 protocol=json.loads((basic/'protocol.json').read_bytes())
 prefix=f'scale-{side}'

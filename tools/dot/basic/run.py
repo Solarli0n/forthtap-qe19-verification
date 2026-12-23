@@ -37,13 +37,13 @@ def tree(root):
 def init(out):
     manifest=INPUT/'MANIFEST.sha256'
     need(ok(run('/bin/zsh','-c','cd "$1" && /usr/bin/shasum -c MANIFEST.sha256','_',INPUT)),'Codex input manifest mismatch')
-    anchored=[Path(__file__),HERE/'METHOD-RU.md',manifest,INPUT/'qe.py',qe.BIN]
+    anchored=[Path(__file__),HERE/'METHOD.md',manifest,INPUT/'qe.py',qe.BIN]
     for c in CASES:
         for s in SIDES:
             f=route(c,s); qe.validate(c,s,jsonget(f)); anchored.append(f)
     for name in ('Undo','CheckNeutral'):
         anchored.append(out/name)
-    anchored.extend([out/'fixtures.sha256',out/'observer.sha256',out/'RESTORE-RU.md'])
+    anchored.extend([out/'fixtures.sha256',out/'observer.sha256',out/'RESTORE.md'])
     need(all(p.is_file() and not p.is_symlink() for p in anchored),'not ready: exact helpers, fixture/observer manifests and restoration plan required')
     need((APP.parent.parent/'commit.txt').read_text().strip()==COMMIT,'candidate commit receipt')
     need(version(APP)=='0.9.468' and version(STOCK)=='0.9.461','expected versions')

@@ -50,25 +50,21 @@ for k,n in [('Q2a',5),('Q2b',4),('Q3a',4),('Q5a',2),('Q5b',2),('Q6b',10)]:
         counts={sum(e['action']=='press' for e in r['events']) for r in side}
         assert len(counts)==1
         clicks[k].append(counts.pop())
-def export(lang):
-    ru=lang=='ru'
+def export():
     out=io.StringIO(newline='')
-    w=csv.writer(out,delimiter=';' if ru else ',')
-    w.writerow(['ID','Задача','Старт','Сборка','Серия','Пара','FT, с','LR, с','Статус'] if ru else
-               ['ID','Task','Start','Build','Series','Pair','FT s','LR s','Status'])
+    w=csv.writer(out)
+    w.writerow(['ID','Task','Start','Build','Series','Pair','FT s','LR s','Status'])
     for k in extra:
         for i in slots[k]:
             group={'Q5a':'calibration','Q5b':'pilot'}.get(k,'formal')
-            st=('В расчёте' if ru else 'Included') if i in pairs[k] else ('Исключена' if ru else 'Excluded')
+            st='Included' if i in pairs[k] else 'Excluded'
             def number(r):
                 if not r or r['seconds'] is None:return ''
-                value=str(r['seconds'])
-                return value.replace('.',',') if ru else value
-            w.writerow([k,name(k,ru),state(k,ru),build[k],group,i,*[number(record(k,i,s)) for s in ('FT','LR')],st])
-    return out.getvalue().encode('utf-8-sig' if ru else 'utf8')
+                return str(r['seconds'])
+            w.writerow([k,name(k),state(k),build[k],group,i,*[number(record(k,i,s)) for s in ('FT','LR')],st])
+    return out.getvalue().encode('utf8')
 if __name__=='__main__':
-    for lang in ('en','ru'):
-        p=base/f'additional-quick-edit-{lang}.csv'
-        if '--write' in sys.argv:p.write_bytes(export(lang))
-        else:assert p.read_bytes()==export(lang)
+    p=base/'additional-quick-edit-en.csv'
+    if '--write' in sys.argv:p.write_bytes(export())
+    else:assert p.read_bytes()==export()
     print('Supplementary results:',pairs)

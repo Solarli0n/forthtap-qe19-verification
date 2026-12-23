@@ -5,7 +5,7 @@ d=Path(__file__).resolve().parent
 night=d.parent.parent
 out=(night/'runs/basic-468-180-v1')
 side=sys.argv[1]
-if side not in ('LR','FT') or 'Допускаю формальный блок Basic a' not in (night/'codex/REPLY-04.md').read_text():
+if side not in ('LR','FT') or 'Formal Basic a block approved' not in (night/'codex/REPLY-04.md').read_text():
     raise SystemExit('wrong side or missing approval')
 def path(c,s,n):return out/f'formal-{c}-{s}-{n:02}.json'
 def failures(c):

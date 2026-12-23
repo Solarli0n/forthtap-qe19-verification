@@ -7,7 +7,7 @@ C='Q5a'
 r=m.night/'runs/hidden-468-180-v1'
 m.req(s in m.SIDES and phase in ('cal','formal'),'args')
 gate=m.night/'codex/REPLY-11.md'
-m.req('Y382 у ОБЕИХ' in gate.read_text() and all((r/f'{side}-probe.json').is_file() for side in m.SIDES),'both validated layouts required')
+m.req('Y382 on BOTH' in gate.read_text() and all((r/f'{side}-probe.json').is_file() for side in m.SIDES),'both validated layouts required')
 for side in m.SIDES:
     g=m.get(r/f'{side}-probe.json')
     m.req([x['detected_y'] for x in g['Q5aVisible']+g['Q5aVisibleRepeat']]==[382]*4,'layout evidence wrong')

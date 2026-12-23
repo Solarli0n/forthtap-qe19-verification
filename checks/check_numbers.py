@@ -381,8 +381,7 @@ def main():
     tools, readback = copy_and_sync(jsonl('tool-events.jsonl'))
     everything = {**extra, **tools, 'Q4a': rotation(), **main_results}
 
-    pages = [(SITE / 'method.html', True), (SITE / 'method-ru.html', True),
-             (SITE / 'index.html', False), (SITE / 'ru.html', False)]
+    pages = [(SITE / 'method.html', True), (SITE / 'index.html', False)]
     pages += [(p, 'method' in p.name or 'benchmark-methodology' in p.name) for p in args.html]
     total_ok = total = 0
     for path, ranges in pages:

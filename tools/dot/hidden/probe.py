@@ -5,7 +5,7 @@ night=Path(__file__).resolve().parents[2]; sys.path.insert(0,str(night/'dot/mask
 import slots as m
 s=sys.argv[1]
 state=night/'runs/hidden-468-180-v1'
-m.req(s in m.SIDES and 'Приоритет Q6b' in (night/'codex/REPLY-11.md').read_text(),'probe authorization')
+m.req(s in m.SIDES and 'Q6b priority' in (night/'codex/REPLY-11.md').read_text(),'probe authorization')
 def req(x,mess):m.req(x,mess)
 def label(q,key):return m.layout.y_label(q,state/f'{s}-{key}.label.png')
 def cap(key):m.layout.capture(state/f'{s}-{key}.pane.png',885,122,377,387)

@@ -1,7 +1,7 @@
 1. Files against the published manifest (data/CONTENTS.sha256)
-  145 files match.
+  140 files match.
 2. The scripts published with the data
-  data/study.py: 183 records, 11 conditions, 37 included pairs, 4 results. Both CSV sets agree with the original protocol.
+  data/study.py: 183 records, 11 conditions, 37 included pairs, 4 results. Both CSVs agree with the original protocol.
   data/extra.py: Supplementary results: {'Q2a': [1, 3, 4, 6, 7], 'Q2b': [3, 4, 5, 6], 'Q3a': [3, 4, 5, 6], 'Q5a': [1, 3], 'Q5b': [2, 3], 'Q6b': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
   data/rotation.py: Q4a [0.7575, 2.0485, 1.2910000000000004, 63.02172321210642]
   data/tools.py: Checked 63 pairs for 17 additional conditions, 62 included.
@@ -9,9 +9,7 @@
 3. Medians recomputed here from the raw logs, compared with the site pages
   Primary test: 4 of 11 conditions meet the threshold (Q1a, Q1b, Q3b, Q6a), 37 pairs.
   method.html: 28 of 28 table rows match (time, range, difference, percent, pairs)
-  method-ru.html: 28 of 28 table rows match (time, range, difference, percent, pairs)
   index.html: 26 of 26 table rows match (time, difference, percent)
-  ru.html: 26 of 26 table rows match (time, difference, percent)
 4. Numbers in the page text
   OK  Q1a: Quick Edit pointer travel: "moved 60 points with Quick Edit"
   OK  Q1a: Lightroom pointer travel: "about 457 points with the Exposure slider"
@@ -49,4 +47,4 @@ AS1b        4.3880       4.3370   -0.0510    -1.18      5
 AS2tb       5.0880       6.3760    1.2880    20.20      5
 AS2b        4.5570       4.9650    0.4080     8.22      5
 
-PASS: 108 table rows on 4 pages and 5 text figures agree with the raw logs. 0 problems.
+PASS: 54 table rows on 2 pages and 5 text figures agree with the raw logs. 0 problems.

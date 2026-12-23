@@ -67,7 +67,7 @@ What is in the folders:
 |---|---|
 | `checks/` | `check_numbers.py` (part 1) and `dry_run.py` (part 2) |
 | `data/` | Published data and scripts, byte-identical to `forthtap-data-2026-12-20.zip` on the site (photos are in `fixtures/`) |
-| `site-snapshot/` | The four study pages (English and Russian) as published |
+| `site-snapshot/` | The two study pages as published |
 | `fixtures/` | The 121 synthetic test photos and `generate.py`, which makes equivalent ones |
 | `routes/` | The exact start points, end points and keys of every route, in screen points |
 | `tools/codex/` | The input and timing tools (Swift and Python) and their simulation tests |
@@ -80,7 +80,7 @@ What is not included, and what a new run must supply itself:
 
 - Lightroom Classic, macOS and the ForthTap app. See `VERSIONS.md`; we keep the tested build and reviewers can ask for it.
 - The original catalog, screenshots and screen-region templates.
-- A few lab helpers the scenario scripts in `tools/dot/` expect (a manifest of the built tools, a neutral-input check and a restore plan). Your agent writes its own equivalents. The scenario scripts also assume our folder layout under `tools/`; adapt them to yours.
+- A few lab helpers the scenario scripts in `tools/dot/` expect (a manifest of the built tools, a neutral-input check and a restore plan). Your agent writes its own equivalents. The scenario scripts also assume our folder layout under `tools/`; adapt them to yours. Their approval checks look for lines in our internal lab notes, which are not included; those lines are quoted here in English.
 
 ## 3. Versions
 

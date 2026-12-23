@@ -20,7 +20,7 @@ def freeze():
     need=['LR','FT']
     objs=[json.loads((legacy/f'scale-{s}.json').read_bytes()) for s in need]
     scale=all(x.get('eligible') and len(x.get('reset',[]))==2 and all(r['raw']['value']==r['ui']['value']==0 for r in x['reset']) for x in objs)
-    paths=[Path(__file__),here/'layout.py',here/'MaskField',here/'Ref-Q5.png',here/'TIMED-RU.md',
+    paths=[Path(__file__),here/'layout.py',here/'MaskField',here/'Ref-Q5.png',here/'TIMED.md',
            basic/'protocol.json',basic/'fixtures.sha256',basic/'observer.sha256',
            qe.BIN,night/'codex/mask393/qe.py',night/'codex/MASK-PLAN.md']
     paths += [legacy/f'scale-{s}.json' for s in need]
