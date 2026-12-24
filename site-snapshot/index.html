@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OyQJDaJvsDVeW5CzosnA4f/cRq48whftLmtoihJalbM=' 'sha256-86nvhEs/bVgmqoOlLenuAzl+lWS5MlDD1eB/4IN3Mqc=' 'sha256-p1w9bV1P31HFFgviyahC0BmBXTYKTNk1ZhjymDlWX0Q=' 'sha256-eW9pM/J4acVJ7pxmUxDhF7ZaGCnBsGZeOVWcm6myhuY=' 'sha256-DDRp97vlVaPxY4kUrt4SNDWt/Yszk23nWkWHx5a/1ug=' 'sha256-b8eITw2BN2rkLMnUnd3FubtRiYl+WDD6h2G2Ng2haQA=' 'sha256-4NQ6DxjT6aX9C8zGyYu4uR+0bJYAvqbX4t6EvgeyCVw=' https://widget.trustpilot.com https://static.cloudflareinsights.com https://e.forthtap.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; connect-src 'self' https://e.forthtap.com https://formspree.io https://updates.forthtap.com https://cloudflareinsights.com; frame-src https://widget.trustpilot.com; form-action 'self' https://formspree.io">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lightroom Classic with and without ForthTap · Speed test</title>
 <meta name="description" content="We timed mouse moves, clicks and keystrokes for 13 editing tasks in Lightroom Classic on a Mac, with and without ForthTap. See every result, the yearly estimate and the data.">
@@ -144,9 +145,11 @@ footer .ft-links a{white-space:nowrap}
 .race .lwbox .st-scene.lw-scene{width:100%}
 .lwbox .lw-photo,.lwbox .lw-cell{--b:1}
 .lwbox .lw-prog{display:none}
-/* The widget lying flat (454 x 52 points) at the scale of the old column, in the grey canvas above the photo,
-   flush with the photo's right edge (photo 49-649 x 120-519; grey 18-120). The Synced message keeps the grey below. */
-.wf { position: absolute; display: block; left: calc(376.6 * var(--u)); top: calc(53.4 * var(--u)); width: calc(272.4 * var(--u)); height: calc(31.2 * var(--u)); overflow: visible; border-radius: calc(7.2 * var(--u)); box-shadow: 0 calc(5 * var(--u)) calc(14 * var(--u)) #0000004d; fill: #f2f2f2; }
+/* The widget lying flat (454 x 52 points) at the scale of the old column, in the grey canvas below the photo,
+   flush with the photo's right edge (photo 49-649 x 120-519; grey below 519-622, centre 570.5).
+   Dmitry, 24 Dec: "в серую область" meant below. The ForthTap lane's Synced message moves to the photo's left edge
+   in the same strip so the two never overlap; the Lightroom lane keeps its centred message. */
+.wf { position: absolute; display: block; left: calc(376.6 * var(--u)); top: calc(554.9 * var(--u)); width: calc(272.4 * var(--u)); height: calc(31.2 * var(--u)); overflow: visible; border-radius: calc(7.2 * var(--u)); box-shadow: 0 calc(5 * var(--u)) calc(14 * var(--u)) #0000004d; fill: #f2f2f2; }
 .wf-l { fill: none; stroke: #f2f2f2; stroke-linecap: round; stroke-linejoin: round; }
 .wf text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; font-weight: 600; text-anchor: middle; font-variant-numeric: tabular-nums; }
 .wf-n { font-size: 19.5px; fill: #fff; }
@@ -158,6 +161,7 @@ footer .ft-links a{white-space:nowrap}
 .wf-ink { opacity: .54; transition: opacity .12s; }
 .wf-b.is-down .wf-bg { opacity: .24; }
 .wf-spin { visibility: hidden; }
+#copy [data-lw=ft] .toast { left: calc(49 * var(--u)); transform: none; }
 .sd{position:absolute;z-index:6;left:calc(165*var(--u));top:calc(62*var(--u));width:calc(670*var(--u));height:calc(590*var(--u));
  border-radius:calc(11*var(--u));background:#2d2d2f;box-shadow:0 0 0 .5px #000,inset 0 0 0 .5px #ffffff26,0 calc(22*var(--u)) calc(60*var(--u)) #000a;
  font:400 calc(13*var(--u))/1 -apple-system,"Helvetica Neue",sans-serif;color:#dcdcdc;opacity:0;transform:scale(.97);transition:opacity .18s,transform .18s;pointer-events:none}
@@ -808,6 +812,28 @@ body>header .cta-btn.small{min-height:42px;padding:9px 20px;font-size:15px;font-
 @media(min-width:2200px){body>header{padding:0 max(48px,calc((100% - 1544px)/2))}}
 @media(max-width:760px){body>header{padding:0 20px}}
 @media(prefers-reduced-motion:reduce){body>header{transition:none}}
+/* More than we measured (restored 24 Dec 2026 at Dmitry's word): the three extra tools after Time Saver.
+   Rules from the 22 Dec version, scoped to #extra-tools; the plus is the site's action blue, as Codex set it that day. */
+#extra-tools{margin-top:64px;scroll-margin-top:28px;text-align:center}
+#extra-tools h3{margin:0 0 12px;font-size:26px;font-weight:600;line-height:1.2;letter-spacing:-.025em;color:#17212e}
+#extra-tools .grey{text-wrap:balance;max-width:620px}
+#extra-tools .grey span{display:block}
+#extra-tools strong{font-weight:600;color:#17212e}
+#extra-tools .more-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px;text-align:left}
+#extra-tools .card{background:#fff;border-radius:18px;padding:21px}
+#extra-tools h4{display:flex;align-items:center;gap:10px;margin:0 0 13px;font-size:15px;font-weight:600;line-height:1.3;letter-spacing:-.012em;color:#4a5664}
+#extra-tools h4::before{content:"";flex:none;width:28px;height:28px;background:#086ed8;clip-path:polygon(41% 0,59% 0,59% 41%,100% 41%,100% 59%,59% 59%,59% 100%,41% 100%,41% 59%,0 59%,0 41%,41% 41%)}
+#extra-tools b{display:block;font-size:22px;font-weight:650;letter-spacing:-.02em;line-height:1.2;margin-bottom:10px;color:#17212e;text-wrap:balance}
+#extra-tools .card p{margin:0;font-size:15px;color:#4a5664;line-height:1.5;text-wrap:pretty}
+@media(min-width:761px){
+ #extra-tools .more-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+ #extra-tools .card{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0}
+}
+@media(min-width:901px){
+ #extra-tools .card{padding:26px}
+ #extra-tools h4{font-size:16px;margin-bottom:20px}
+ #extra-tools b{font-size:24px}
+}
 /* One rhythm with the homepage (type.css / phone.css there): 120px above every section, 64px on a phone,
    measured from the last line of one section to the heading of the next. */
 :root{--sec:120px}
@@ -975,7 +1001,7 @@ footer#footer{margin-top:100px}
         <span><b data-save-clicks>4</b> fewer clicks</span>
         <span><b><span data-save-seconds>3.10</span> s</b> saved</span>
       </div>
-      <p>Median of 3 runs · <a href="#S4">View this test</a></p>
+      <p>Per sync to 14 photos · Median of 3 runs · <a href="#S4">View this test</a></p>
     </div>
     <p class="sync-context"><strong>Why open Sync?</strong> Lightroom's quicker ways copy too much. Previous copies every setting from the last photo. Option-click on Sync reuses the boxes ticked last time, here almost all of them. So you open Sync and tick two boxes. ForthTap copies only what you changed and leaves your exclusions, like crop, as they are.</p>
   </div>
@@ -1080,6 +1106,27 @@ footer#footer{margin-top:100px}
           <a href="#time-saver-results">Compare both layouts on 1,500 photos</a>
         </div>
       </details>
+    </div>
+    <div id="extra-tools">
+      <h3>Bonus time on top</h3>
+      <p class="grey">Three tools that edit a whole series in one pass. <span>We kept them out of our estimates, so <strong>every minute they save is extra.</strong></span></p>
+      <div class="more-grid">
+        <div class="card">
+          <h4>Auto Exposure</h4>
+          <b>Adapt to changing light</b>
+          <p>Select shots taken in sun and shade. ForthTap sets a separate exposure for each photo in one pass.</p>
+        </div>
+        <div class="card">
+          <h4>Relative Adjustment</h4>
+          <b>Brighten a whole series</b>
+          <p>Add the same amount to each photo’s exposure and preserve the differences between shots.</p>
+        </div>
+        <div class="card">
+          <h4>Flexible Auto Sync</h4>
+          <b>Decide after you edit</b>
+          <p>Apply your last edit to the series even if Auto Sync was off when you made it.</p>
+        </div>
+      </div>
     </div>
 </section>
 <section id="adds" aria-labelledby="adds-title">
