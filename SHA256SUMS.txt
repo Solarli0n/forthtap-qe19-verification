@@ -182,7 +182,7 @@ cc1c64a11e756269bb9cc752d724ce8527c5101f28800a58acf853943dfcf72a  ./routes/mask3
 6db64d9d6273cdf3338b616c61643c2238f798b3400761383b392c2c5838c801  ./routes/mask393/Q5a-LR.json
 cc1c64a11e756269bb9cc752d724ce8527c5101f28800a58acf853943dfcf72a  ./routes/mask393/Q5b-FT.json
 492f566534e3a63cd7c78fa2bf4f8ab15b83ce39bd48cccf7d593e2118f0dee7  ./routes/mask393/Q5b-LR.json
-495c18e67a992c5ca6dd2ba6762e117e26a2f5bcdd847fd22d742dc47856c27d  ./site-snapshot/index.html
+38d14ca90c2e01b713ddb10525031a1d3d38574f78f64ed34be9b73732214f3b  ./site-snapshot/index.html
 b2d3d00ab84799c700395c9e66940b6baaffb99c75c67c66d9af448f386c1fac  ./site-snapshot/method.html
 fb326541aa74abfc094396e397e2da8b4e1afde2eb7ca71261fdaacdae3d6162  ./tools/PROVENANCE.csv
 c1b775cd118d9879f64cab829594bb5535cb5294d80185c4636a4c66bd95663b  ./tools/codex/hidden180/Sources/Bridge.swift
